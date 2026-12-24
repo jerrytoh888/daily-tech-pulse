@@ -1,0 +1,17 @@
+{
+  "name": "Daily Tech & AI Pulse",
+  "short_name": "TechPulse",
+  "description": "Daily pre-market news & stock-impact briefing for NVDA, ANT, GOOGL, TSLA, SPCX, META, AMZN, and MSFT.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
