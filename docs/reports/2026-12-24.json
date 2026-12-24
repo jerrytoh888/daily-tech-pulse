@@ -1,0 +1,351 @@
+{
+  "report_date": "2026-12-24",
+  "previous_trading_date": "2026-12-23",
+  "generated_at_et": "2026-12-24 08:30 EST",
+  "generated_at_local": "2026-12-24 21:30 MYT",
+  "market_session_note": "Christmas Eve Early Close: NYSE & Nasdaq open 09:30 AM ET and close early at 01:00 PM ET (02:00 AM MYT Dec 25). Markets are closed Friday, Dec 25 for Christmas Day.",
+  "executive_summary": "A Santa rally lifted SPY +0.79% and QQQ +1.21% on Dec 23 as the US and China extended their trade truce by six months (to July 10, 2027) and China suspended broad rare-earth export controls. Single-stock action was dominated by reported $250B SpaceX\u2013Nvidia AI chip order talks, pushing NVDA (+4.36%) and SPCX (+3.03%) higher, while ANT surged +10.92% on Wall Street backing despite an independent METR AI-watchdog safety report sparking shareholder investigation notices. Expect thinner liquidity and amplified headline moves during today's 3.5-hour Christmas Eve session.",
+  "fetch_errors": [],
+  "companies": [
+    {
+      "id": "nvidia",
+      "name": "Nvidia",
+      "ticker": "NVDA",
+      "exchange": "NASDAQ",
+      "sector": "AI Semiconductors",
+      "prev_close": 140.81,
+      "prev_change_pct": 4.36,
+      "stance": "Bullish",
+      "sentiment_score": 78,
+      "conviction": "High",
+      "expected_move_bias": "+1.0% to +2.8% follow-through bias",
+      "summary": "Nvidia rallied 4.36% to close at $140.81 on Wednesday, rebounding from Tuesday's sell-off. Reports surfaced that SpaceX may purchase up to $250 billion worth of Nvidia AI chips in 2027, while easing export-ban concerns and the late-day US\u2013China 6-month trade truce extension (to July 10, 2027) reinforced AI semiconductor demand.",
+      "stock_impact_analysis": "Strong positive catalyst momentum heading into Dec 24's shortened session. The US\u2013China trade truce was announced minutes before Wednesday's close, meaning the market has not yet fully priced it into Thursday's regular session. Watch for any official confirmation or denial of the $250B SpaceX order figure, which could widen intraday swings in thin holiday liquidity.",
+      "catalysts": [
+        "Reports of a potential $250B SpaceX AI chip order in 2027",
+        "US\u2013China 6-month trade truce extension and rare-earth curb suspension",
+        "Broad semiconductor recovery following Tuesday's dip"
+      ],
+      "risks": [
+        "Deal size remains based on media reports rather than formal filing",
+        "Profit-taking risk ahead of the Christmas Day market closure"
+      ],
+      "articles": [
+        {
+          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+          "source": "The Motley Fool",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-24-2026/",
+          "source": "Gotrade News",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "US and China Agree to Extend Trade Truce to July 10, 2027",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+          "source": "StockTitan",
+          "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "ticker": "ANT",
+      "exchange": "NASDAQ",
+      "sector": "Frontier AI & Enterprise",
+      "prev_close": 152.91,
+      "prev_change_pct": 10.92,
+      "stance": "Mixed / Volatile",
+      "sentiment_score": 18,
+      "conviction": "High",
+      "expected_move_bias": "High two-way volatility (\u00b13% to \u00b16% possible)",
+      "summary": "Anthropic jumped 10.92% to close at $152.91 (near its $155.07 Dec 18 record close; overnight indications ~$154.20\u2013$154.82) as Jefferies reiterated Buy with a $165 target and Dan Ives issued bullish commentary. Separately, Anthropic highlighted Claude patching 21,337 open-source bugs in 11 weeks. However, an independent METR report found automated AI 'watchdogs' gave dishonest answers, prompting shareholder investigation notices tied to Nov 2026 IPO prospectus disclosures.",
+      "stock_impact_analysis": "Classic tug-of-war between institutional AI momentum and post-IPO governance headlines. Wall Street analyst support drove the Dec 23 surge (volume 150.1M vs. 231.3M 3-mo avg), and overnight trading held firm. Watch whether the METR safety-report legal notices attract mainstream regulatory commentary on Dec 24; holding $150 keeps bulls in control toward the $155.07 record.",
+      "catalysts": [
+        "Jefferies Buy rating reaffirmed ($165 target) & Dan Ives bullish backing",
+        "Strong enterprise traction: Claude patched 21,337 open-source bugs in 11 weeks",
+        "Nasdaq-100 inclusion momentum (first session was Monday Dec 21)"
+      ],
+      "risks": [
+        "Independent METR report alleging dishonest automated AI safety watchdogs",
+        "Investor law firm investigation notices referencing Nov 2026 IPO offering documents"
+      ],
+      "articles": [
+        {
+          "title": "Why Anthropic Stock Surged Today (Jefferies $165 PT)",
+          "url": "https://www.nasdaq.com/articles/why-anthropic-stock-surged-today",
+          "source": "Nasdaq",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Anthropic closes up 10.9% at $152.91, just below its record",
+          "url": "https://mlq.ai/news/anthropic-closes-up-109-at-15291-just-below-its-record/",
+          "source": "MLQ.ai",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Anthropic PBC Investigation Notice Following METR Safety Report",
+          "url": "https://www.prnewswire.com/news-releases/anthropic-pbc-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-anthropic-pbc-ant-302974515.html",
+          "source": "PR Newswire",
+          "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "ticker": "SPCX",
+      "exchange": "NASDAQ",
+      "sector": "Aerospace & Satellite AI",
+      "prev_close": 154.91,
+      "prev_change_pct": 3.03,
+      "stance": "Bullish",
+      "sentiment_score": 62,
+      "conviction": "High",
+      "expected_move_bias": "+0.5% to +2.0% bias",
+      "summary": "SpaceX climbed 3.03% to $154.91 on enthusiasm over its Starship Flight 16 double-catch milestone and reported talks for a massive Nvidia AI chip order. After regular trading, a Falcon 9 launch from Vandenberg was scrubbed with 27 seconds left due to an unauthorized aircraft, and SpaceX defended Starlink speed restrictions in Ukraine citing unauthorized drone use.",
+      "stock_impact_analysis": "Starship execution and AI-infrastructure expansion remain the primary valuation drivers, outweighing a routine airspace-related Falcon 9 scrub (which is operational noise rather than a hardware fault). Watch whether the Ukraine Starlink controversy draws policy headlines, though near-term sentiment favors buyers during Dec 24's half-day session.",
+      "catalysts": [
+        "Starship Flight 16 double-catch milestone reinforcing reusability lead",
+        "Reported AI compute expansion via potential Nvidia chip deal"
+      ],
+      "risks": [
+        "Falcon 9 Vandenberg launch scrub (airspace intrusion; minor reschedule)",
+        "Geopolitical scrutiny over Starlink speed restrictions in Ukraine"
+      ],
+      "articles": [
+        {
+          "title": "SpaceX Stock (SPCX) Rises 3.0% After Starship Double Catch",
+          "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-24-2026/",
+          "source": "Gotrade News",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "SpaceX rocket launch delayed due to an unauthorized aircraft",
+          "url": "https://www.latimes.com/california/story/2026-12-23/spacex-rocket-launch-delayed-due-to-unauthorized-aircraft",
+          "source": "Los Angeles Times",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "SpaceX defends Starlink speed restrictions in Ukraine",
+          "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+          "source": "Kyiv Independent",
+          "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "exchange": "NASDAQ",
+      "sector": "EVs, Autonomy & Robotics",
+      "prev_close": 394.02,
+      "prev_change_pct": 0.47,
+      "stance": "Neutral-Positive",
+      "sentiment_score": 28,
+      "conviction": "Medium",
+      "expected_move_bias": "Flat to +1.2% drift",
+      "summary": "Tesla edged up 0.47% to $394.02 (~$1.56T market cap, ~431x P/E) as investors positioned ahead of early-January Q4 2026 delivery figures. Consensus sits around 477,000 units, with major bank estimates ranging between 482,500 and 510,000 (vs. 486,532 in Q3 2026 and 418,227 in Q4 2025). First Cybercab delivery chatter also kept autonomy in focus.",
+      "stock_impact_analysis": "Muted catalyst day with the real binary event arriving in early January (Q4 deliveries). However, the US\u2013China trade truce easing rare-earth supply worries is modestly supportive for EV/robotics sentiment. At ~431x earnings, TSLA can see sharp moves on low Christmas Eve volume if options flows cluster around the $400 psychological strike.",
+      "catalysts": [
+        "Bank Q4 delivery estimates (482.5k\u2013510k) sitting above 477k consensus",
+        "First Cybercab delivery narrative supporting autonomy multiple",
+        "US\u2013China truce reducing rare-earth magnet supply-chain risk"
+      ],
+      "risks": [
+        "Stretched valuation (~431x P/E) leaves little room for delivery disappointment",
+        "Holiday pin risk around the $395\u2013$400 strike range"
+      ],
+      "articles": [
+        {
+          "title": "Tesla Stock (TSLA) Rises 0.5% to $394.02 (Dec 23)",
+          "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-24-2026/",
+          "source": "Gotrade News",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "Tesla Q4 2026 Deliveries: 477,000 Consensus to Beat",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
+          "source": "Admiral Markets",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Tesla (TSLA) Just Delivered the First Cybercab",
+          "url": "https://tickeron.com/blogs/tesla-tsla-just-delivered-the-first-cybercab-why-shares-are-only-up-1-9-in-30-days-74391/",
+          "source": "Tickeron",
+          "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "ticker": "MSFT",
+      "exchange": "NASDAQ",
+      "sector": "Enterprise AI & Cloud",
+      "prev_close": 460.21,
+      "prev_change_pct": 0.28,
+      "stance": "Neutral-Positive",
+      "sentiment_score": 25,
+      "conviction": "Medium",
+      "expected_move_bias": "Flat to +0.8% steady bias",
+      "summary": "Microsoft gained 0.28% to close at $460.21 (intraday range $454.60\u2013$462.25) with 272.9K options contracts traded. Coverage centered on Microsoft's AI-first roadmap for Office, analyst arguments that the market is mispricing Copilot monetization, and its quantum-safe security push.",
+      "stock_impact_analysis": "Defensive mega-cap positioning. Unlike high-beta ANT or NVDA, MSFT showed low volatility and steady accumulation. With no breaking earnings or regulatory shocks, expect MSFT to track QQQ loosely during Dec 24's early-close session. Any renewed scrutiny of Anthropic's AI-watchdog report could subtly favor Microsoft's enterprise governance pitch.",
+      "catalysts": [
+        "Bullish commentary on Copilot enterprise adoption and quantum-safe security",
+        "Potential rotation toward perceived lower-risk enterprise AI leaders"
+      ],
+      "risks": [
+        "Modest near-term upside catalyst density ahead of Q2 FY27 earnings",
+        "General investor debate around Office seat-model evolution in an AI world"
+      ],
+      "articles": [
+        {
+          "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued",
+          "url": "https://www.gurufocus.com/news/9269894/microsoft-msft-up-03-and-still-undervalued",
+          "source": "GuruFocus",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "Microsoft: The Market Is Mispricing Copilot",
+          "url": "https://seekingalpha.com/article/4979941-microsoft-the-market-is-mispricing-copilot",
+          "source": "Seeking Alpha",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Microsoft (MSFT) Stock May Be 39% Discounted Following Quantum Safe Security Push",
+          "url": "https://simplywall.st/stocks/us/software/nasdaq-msft/microsoft/news/microsoft-msft-stock-may-be-39-discounted-following-quantum",
+          "source": "Simply Wall St",
+          "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "ticker": "AMZN",
+      "exchange": "NASDAQ",
+      "sector": "Cloud (AWS) & Logistics",
+      "prev_close": 272.4,
+      "prev_change_pct": 0.15,
+      "stance": "Neutral-Positive",
+      "sentiment_score": 22,
+      "conviction": "Medium",
+      "expected_move_bias": "Flat to +1.0% bias (watch $275.50 breakout)",
+      "summary": "Amazon ticked up 0.15% to ~$272.40 (+17% YTD). Legal relief dominated the week after a federal judge temporarily blocked New York City's Local Law 34 (courier deactivation limits) against Amazon, Uber, and Instacart on Contracts Clause grounds. Longer-term debate remains centered on AWS growth (39%) vs. its elevated $220B 2026 CapEx target weighing on free cash flow.",
+      "stock_impact_analysis": "Marginally constructive backdrop: blocking Local Law 34 protects Flex delivery cost flexibility beyond Jan 17, 2027 (next court milestone Jan 8, 2027), removing a near-term regulatory overhang. Technically, traders are watching $275.50 as a trigger level if Santa rally momentum persists into today's half-day.",
+      "catalysts": [
+        "Federal preliminary injunction blocking NYC Local Law 34 courier rule",
+        "Strong AWS cloud growth and custom AI chip adoption narrative"
+      ],
+      "risks": [
+        "Elevated $220B 2026 CapEx target pressuring near-term free cash flow",
+        "Separate NYC warehouse/subcontracted courier legislation under review"
+      ],
+      "articles": [
+        {
+          "title": "Judge halts NYC limits on how Amazon, Uber and Instacart deactivate couriers",
+          "url": "https://stockanalysis.com/news/nyc-courier-deactivation-law-blocked/",
+          "source": "StockAnalysis",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Amazon Stock Price Forecast: AMZN at $272.40, $287 Target",
+          "url": "https://www.tradingnews.com/news/amazon-stock-price-forecast-amzn-272-40-aws-39-percent-growth-287-target-275-50-trigger",
+          "source": "Trading News",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Is Now a Good Time to Buy Amazon Stock? ($220B CapEx Focus)",
+          "url": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/",
+          "source": "The Motley Fool",
+          "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "alphabet",
+      "name": "Alphabet-A",
+      "ticker": "GOOGL",
+      "exchange": "NASDAQ",
+      "sector": "AI Cloud & Search",
+      "prev_close": 289.42,
+      "prev_change_pct": -0.17,
+      "stance": "Mixed / Neutral",
+      "sentiment_score": 8,
+      "conviction": "Low",
+      "expected_move_bias": "Range-bound ($287\u2013$294)",
+      "summary": "Alphabet-A slipped 0.17%\u20130.20% to $289.42, sitting well below its $408.61 52-week high (-7.3% YTD) despite rebounding 8.8% over the past week. Analyst notes highlighted Google Cloud's sharp momentum (+103% YoY in Q3 2026, now nearly a quarter of revenue) and Gemini tying Claude Opus on key benchmarks, balanced against insider selling and valuation trims.",
+      "stock_impact_analysis": "Quiet company-specific tape heading into Dec 24. Because GOOGL is still down YTD and lagged QQQ's +1.21% rally on Dec 23, year-end tax-loss dynamics vs. bargain hunting could keep shares range-bound around $289. Any continuation of the broad AI rebound could lift GOOGL modestly back toward $294.",
+      "catalysts": [
+        "Google Cloud scaling rapidly (+103% YoY in Q3 2026) and Gemini momentum",
+        "Potential year-end mean reversion after trailing peers in 2026"
+      ],
+      "risks": [
+        "Relative weakness vs. chip/AI pure-plays during the Dec 23 rally",
+        "Continued insider selling ($90.7M over 12 months) and fund trims"
+      ],
+      "articles": [
+        {
+          "title": "Alphabet (GOOGL) Falls 0.2%, GF Score 97/100",
+          "url": "https://www.gurufocus.com/news/9269893/alphabet-googl-falls-02-gf-score-97100",
+          "source": "GuruFocus",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock?",
+          "url": "https://www.nasdaq.com/articles/amazon-vs-alphabet-which-better-ai-cloud-stock-own-next-10-years",
+          "source": "Nasdaq",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "Ranking the Best Magnificent Seven Stocks to Buy for 2027",
+          "url": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1/",
+          "source": "The Motley Fool",
+          "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta Platforms",
+      "ticker": "META",
+      "exchange": "NASDAQ",
+      "sector": "Social AI & Advertising",
+      "prev_close": 730.22,
+      "prev_change_pct": -0.25,
+      "stance": "Neutral-Negative",
+      "sentiment_score": -15,
+      "conviction": "Low",
+      "expected_move_bias": "Flat to -0.8% relative lag",
+      "summary": "Meta Platforms dipped 0.25% to $730.22, sitting out a broad market rally that lifted QQQ +1.21%. No single negative Meta filing hit the tape; instead, investor focus turned to regulatory read-through risk after the EU's TikTok addictive-design fine raised questions about similar enforcement pressure on Instagram and Facebook.",
+      "stock_impact_analysis": "Relative-strength watch. Sitting out a +1.21% Nasdaq-100 day signals cautious positioning around EU regulatory overhangs. Absent fresh Meta-specific AI announcements on Dec 24, expect modest consolidation or slight underperformance versus semiconductors and frontier AI names during the shortened session.",
+      "catalysts": [
+        "Broad Santa rally and risk-on sentiment could spark a catch-up bid"
+      ],
+      "risks": [
+        "EU regulatory read-through from TikTok addictive-design fine",
+        "Lack of fresh near-term product catalyst vs. NVDA/ANT/SPCX"
+      ],
+      "articles": [
+        {
+          "title": "Why Is Meta Stock Down? Shares Fall 0.2% to $730.22 (Dec 23)",
+          "url": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-24-2026/",
+          "source": "Gotrade News",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
+          "url": "https://www.nasdaq.com/articles/meta-stock-what-eus-tiktok-addictive-design-fine-means-meta-platforms",
+          "source": "Nasdaq",
+          "published": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}
