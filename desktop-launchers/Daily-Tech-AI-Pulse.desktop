@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Daily Tech & AI Pulse
+Comment=Open Daily Tech & AI Pre-Market Briefing
+Exec=xdg-open /home/antigravity/daily-tech-pulse/reports/latest.html
+Icon=text-html
+Terminal=false
+Categories=Finance;News;
