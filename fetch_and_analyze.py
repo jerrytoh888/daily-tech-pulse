@@ -181,6 +181,139 @@ def synthesize_company_report(company: dict[str, Any], articles: list[dict[str, 
     }
 
 
+def _project_upside_range(company: dict[str, Any], early_close: bool = False) -> tuple[float, float]:
+    """Estimate a directional intraday upside % range from sentiment, conviction, and momentum."""
+    score = max(0, int(company.get("sentiment_score") or 0))
+    conviction = str(company.get("conviction") or "Low")
+    prev_chg = company.get("prev_change_pct")
+
+    base_low = 0.2 + (score / 100.0) * 1.1
+    base_high = 0.8 + (score / 100.0) * 2.2
+
+    if conviction == "High":
+        base_high += 0.3
+    elif conviction == "Low":
+        base_low = max(0.1, base_low - 0.1)
+        base_high = max(base_low + 0.4, base_high - 0.3)
+
+    if isinstance(prev_chg, (int, float)) and prev_chg > 0:
+        mom_boost = min(prev_chg * 0.12, 0.5)
+        base_low += mom_boost * 0.5
+        base_high += mom_boost
+
+    if early_close:
+        base_low *= 0.85
+        base_high *= 0.90
+
+    low = round(max(0.2, min(base_low, 4.0)), 1)
+    high = round(max(low + 0.5, min(base_high, 6.0)), 1)
+    return low, high
+
+
+def _project_downside_range(company: dict[str, Any], early_close: bool = False) -> tuple[float, float]:
+    """Estimate a directional intraday range for the weakest / let-go candidate."""
+    score = int(company.get("sentiment_score") or 0)
+    neg_mag = max(0, -score)
+    low = -(0.6 + (neg_mag / 100.0) * 2.4)
+    high = 0.3 - (neg_mag / 100.0) * 0.5
+    if early_close:
+        low *= 0.85
+        high *= 0.85
+    low = round(max(-5.0, min(low, -0.4)), 1)
+    high = round(max(low + 0.5, min(high, 0.4)), 1)
+    return low, high
+
+
+def generate_recommendations(
+    companies: list[dict[str, Any]],
+    report_date: str,
+    early_close: bool = False,
+) -> dict[str, Any]:
+    """Build daily top-3 upside picks and a primary let-go (trim/exit) recommendation."""
+    if not companies:
+        return {}
+
+    conv_bonus = {"High": 8.0, "Medium": 4.0, "Low": 0.0}
+
+    def upside_rank_score(c: dict[str, Any]) -> float:
+        sent = float(c.get("sentiment_score") or 0)
+        bonus = conv_bonus.get(str(c.get("conviction") or "Low"), 0.0)
+        prev = c.get("prev_change_pct")
+        mom = max(-3.0, min(float(prev), 5.0)) * 2.0 if isinstance(prev, (int, float)) else 0.0
+        stance = str(c.get("stance") or "").lower()
+        vol_penalty = -10.0 if "volatile" in stance else 0.0
+        return sent + bonus + mom + vol_penalty
+
+    ranked_up = sorted(companies, key=upside_rank_score, reverse=True)
+    top_3: list[dict[str, Any]] = []
+    for idx, comp in enumerate(ranked_up[:3], start=1):
+        low, high = _project_upside_range(comp, early_close=early_close)
+        catalysts = comp.get("catalysts") or []
+        lead_cat = catalysts[0] if catalysts else (comp.get("summary") or "Positive headline balance.")
+        prev_chg = comp.get("prev_change_pct")
+        mom_note = f" Prior session: {prev_chg:+.2f}%." if isinstance(prev_chg, (int, float)) else ""
+        why = (
+            f"Ranks #{idx} on sentiment ({comp.get('sentiment_score', 0):+d}, {comp.get('conviction', 'Low')} conviction). "
+            f"Key driver: {lead_cat}.{mom_note}"
+        ).replace("..", ".")
+        top_3.append({
+            "rank": idx,
+            "id": comp["id"],
+            "name": comp["name"],
+            "ticker": comp["ticker"],
+            "action": "Top Upside Pick",
+            "projected_increase_pct": f"+{low:.1f}% to +{high:.1f}%",
+            "projected_low_pct": low,
+            "projected_high_pct": high,
+            "confidence": comp.get("conviction", "Low"),
+            "stance": comp.get("stance", "Mixed / Neutral"),
+            "why": why,
+        })
+
+    top_ids = {p["id"] for p in top_3}
+    exit_pool = [c for c in companies if c["id"] not in top_ids] or companies
+
+    def downside_rank_score(c: dict[str, Any]) -> float:
+        sent = float(c.get("sentiment_score") or 0)
+        prev = c.get("prev_change_pct")
+        mom = max(-5.0, min(float(prev), 5.0)) * 2.0 if isinstance(prev, (int, float)) else 0.0
+        risk_count = len(c.get("risks") or [])
+        return sent + mom - (risk_count * 2.0)
+
+    weakest = min(exit_pool, key=downside_rank_score)
+    d_low, d_high = _project_downside_range(weakest, early_close=early_close)
+    w_risks = weakest.get("risks") or ["Weaker relative sentiment and fewer near-term upside catalysts."]
+    prev_w = weakest.get("prev_change_pct")
+    w_mom_note = f" Prior session: {prev_w:+.2f}%." if isinstance(prev_w, (int, float)) else ""
+    let_go_why = (
+        f"Weakest risk-adjusted setup in today's watchlist (sentiment {weakest.get('sentiment_score', 0):+d}, "
+        f"{weakest.get('stance', 'Mixed')}). Main drag: {w_risks[0]}.{w_mom_note}"
+    ).replace("..", ".")
+
+    return {
+        "as_of_date": report_date,
+        "top_3_picks": top_3,
+        "stock_to_let_go": {
+            "id": weakest["id"],
+            "name": weakest["name"],
+            "ticker": weakest["ticker"],
+            "action": "Trim / Let Go",
+            "projected_move_pct": f"{d_low:+.1f}% to {d_high:+.1f}%",
+            "projected_low_pct": d_low,
+            "projected_high_pct": d_high,
+            "stance": weakest.get("stance", "Mixed / Neutral"),
+            "conviction": weakest.get("conviction", "Low"),
+            "why": let_go_why,
+            "key_risks": w_risks[:3],
+        },
+        "methodology": (
+            "Heuristic ranking combining 24-hour headline sentiment score, conviction tier, prior-session price "
+            "momentum, and catalyst/risk balance. Projected % ranges are directional scenario estimates — not "
+            "guaranteed returns or financial advice."
+        ),
+    }
+
+
 def render_static_html(report: dict[str, Any]) -> str:
     rows = []
     for c in report["companies"]:
@@ -219,6 +352,72 @@ def render_static_html(report: dict[str, Any]) -> str:
             """
         )
 
+    recs = report.get("recommendations") or {}
+    recs_html = ""
+    if recs.get("top_3_picks") or recs.get("stock_to_let_go"):
+        pick_cards = "".join(
+            f"""
+            <div class="rec-card up">
+              <div class="rec-head">
+                <span class="rec-rank">#{int(p['rank'])}</span>
+                <div class="rec-title">
+                  <strong>{html.escape(p['name'])}</strong>
+                  <span class="ticker">{html.escape(p['ticker'])}</span>
+                </div>
+                <span class="rec-proj up">{html.escape(p['projected_increase_pct'])}</span>
+              </div>
+              <div class="badges" style="margin:6px 0;">
+                <span class="badge up">{html.escape(p.get('stance', 'Bullish'))}</span>
+                <span class="badge muted">Confidence: {html.escape(p.get('confidence', 'Medium'))}</span>
+              </div>
+              <p class="rec-why">{html.escape(p.get('why', ''))}</p>
+            </div>
+            """
+            for p in recs.get("top_3_picks", [])
+        )
+        let_go = recs.get("stock_to_let_go")
+        let_go_html = ""
+        if let_go:
+            risk_items = "".join(
+                f"<li>{html.escape(r)}</li>" for r in let_go.get("key_risks", [])
+            )
+            risks_block = f'<ul class="rec-risks">{risk_items}</ul>' if risk_items else ""
+            let_go_html = f"""
+            <div class="rec-card down">
+              <div class="rec-head">
+                <span class="rec-rank down">LET GO</span>
+                <div class="rec-title">
+                  <strong>{html.escape(let_go['name'])}</strong>
+                  <span class="ticker">{html.escape(let_go['ticker'])}</span>
+                </div>
+                <span class="rec-proj down">{html.escape(let_go.get('projected_move_pct', '—'))}</span>
+              </div>
+              <div class="badges" style="margin:6px 0;">
+                <span class="badge down">{html.escape(let_go.get('action', 'Trim / Let Go'))}</span>
+                <span class="badge muted">{html.escape(let_go.get('stance', 'Bearish'))}</span>
+              </div>
+              <p class="rec-why">{html.escape(let_go.get('why', ''))}</p>
+              {risks_block}
+            </div>
+            """
+        method_note = (
+            f'<p class="rec-note">{html.escape(recs["methodology"])}</p>'
+            if recs.get("methodology")
+            else ""
+        )
+        recs_html = f"""
+    <section class="recs">
+      <div class="recs-header">
+        <h2>Daily Recommendations &mdash; Projected Movers</h2>
+        <span class="recs-sub">Top 3 projected upside picks &amp; primary stock to let go</span>
+      </div>
+      <div class="recs-grid">
+        {pick_cards}
+      </div>
+      {let_go_html}
+      {method_note}
+    </section>"""
+
     market_note = (
         f'<div class="notice">{html.escape(report["market_session_note"])}</div>'
         if report.get("market_session_note")
@@ -240,6 +439,24 @@ def render_static_html(report: dict[str, Any]) -> str:
     .meta {{ color: #94a3b8; font-size: 0.9rem; margin: 0; }}
     .notice {{ margin-top: 12px; padding: 10px 14px; border-radius: 8px; background: #422006; color: #fde68a; border: 1px solid #854d0e; font-size: 0.9rem; }}
     .macro {{ background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; margin-bottom: 20px; }}
+    .recs {{ background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; margin-bottom: 20px; }}
+    .recs-header {{ display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px; }}
+    .recs-header h2 {{ margin: 0; font-size: 1.1rem; }}
+    .recs-sub {{ font-size: 0.82rem; color: #94a3b8; }}
+    .recs-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 12px; }}
+    .rec-card {{ background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 12px 14px; }}
+    .rec-card.up {{ border-left: 3px solid #22c55e; }}
+    .rec-card.down {{ border-left: 3px solid #ef4444; background: #1c1419; border-color: #7f1d1d88; }}
+    .rec-head {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
+    .rec-rank {{ font-size: 0.72rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: #16a34a28; color: #4ade80; border: 1px solid #16a34a66; }}
+    .rec-rank.down {{ background: #dc262628; color: #f87171; border-color: #dc262666; }}
+    .rec-title {{ flex: 1; min-width: 110px; font-size: 0.95rem; }}
+    .rec-proj {{ font-size: 0.88rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }}
+    .rec-proj.up {{ color: #4ade80; }}
+    .rec-proj.down {{ color: #f87171; }}
+    .rec-why {{ margin: 4px 0 0; font-size: 0.85rem; color: #cbd5e1; }}
+    .rec-risks {{ margin: 6px 0 0; padding-left: 18px; font-size: 0.8rem; color: #fca5a5; }}
+    .rec-note {{ margin: 10px 0 0; font-size: 0.76rem; color: #94a3b8; }}
     .grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }}
     .card {{ background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; }}
     .card-head {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }}
@@ -251,6 +468,8 @@ def render_static_html(report: dict[str, Any]) -> str:
     .chg {{ font-size: 0.85rem; font-weight: 600; }}
     .badges {{ display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }}
     .badge {{ font-size: 0.75rem; padding: 3px 8px; border-radius: 999px; background: #0ea5e922; color: #7dd3fc; border: 1px solid #0284c755; }}
+    .badge.up {{ background: #16a34a22; color: #4ade80; border-color: #16a34a66; }}
+    .badge.down {{ background: #dc262622; color: #f87171; border-color: #dc262666; }}
     .badge.muted {{ background: #33415555; color: #cbd5e1; border-color: #475569; }}
     .body, .impact {{ font-size: 0.9rem; margin: 8px 0; color: #cbd5e1; }}
     .links {{ margin: 10px 0 0; padding-left: 18px; font-size: 0.82rem; }}
@@ -275,6 +494,7 @@ def render_static_html(report: dict[str, Any]) -> str:
       <h2 style="margin:0 0 6px;font-size:1.05rem;">Executive Macro Synthesis</h2>
       <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">{html.escape(report['executive_summary'])}</p>
     </section>
+    {recs_html}
     <section class="grid">
       {''.join(rows)}
     </section>
@@ -317,6 +537,12 @@ def build_report(cfg: dict[str, Any], target_date: dt.date, skip_fetch: bool = F
         + (f"Fetch warnings: {len(fetch_errors)}." if fetch_errors else "All RSS feeds retrieved cleanly.")
     )
 
+    recommendations = generate_recommendations(
+        companies_out,
+        target_date.isoformat(),
+        early_close=early_close,
+    )
+
     return {
         "report_date": target_date.isoformat(),
         "previous_trading_date": (target_date - dt.timedelta(days=1)).isoformat(),
@@ -324,6 +550,7 @@ def build_report(cfg: dict[str, Any], target_date: dt.date, skip_fetch: bool = F
         "generated_at_local": now_local.strftime("%Y-%m-%d %H:%M %Z"),
         "market_session_note": note,
         "executive_summary": summary,
+        "recommendations": recommendations,
         "fetch_errors": fetch_errors,
         "companies": companies_out,
     }

@@ -97,6 +97,25 @@
     .macro { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 18px; box-shadow: var(--shadow); }
     .macro h2 { font-size: 13px; margin: 0 0 4px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--faint); }
     .macro p { font-size: 13.5px; margin: 0; color: var(--muted); }
+    .recs { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 18px; box-shadow: var(--shadow); }
+    .recs-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 12px; }
+    .recs-head h2 { font-size: 13px; margin: 0; text-transform: uppercase; letter-spacing: 0.05em; color: var(--faint); }
+    .recs-sub { font-size: 11.5px; color: var(--faint); }
+    .recs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-bottom: 10px; }
+    .rec-card { background: var(--card-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; cursor: pointer; transition: border-color 0.15s ease, transform 0.15s ease; }
+    .rec-card:hover { border-color: var(--primary); transform: translateY(-1px); }
+    .rec-card.up { border-left: 3px solid var(--success); }
+    .rec-card.down { border-left: 3px solid var(--error); background: var(--error-bg); border-color: rgba(220, 38, 38, 0.35); }
+    .rec-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+    .rec-rank { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--success-bg); color: var(--success); border: 1px solid var(--success); }
+    .rec-rank.down { background: var(--error-bg); color: var(--error); border-color: var(--error); }
+    .rec-name { flex: 1; min-width: 110px; font-size: 13.5px; font-weight: 700; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .rec-proj { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .rec-proj.up { color: var(--success); }
+    .rec-proj.down { color: var(--error); }
+    .rec-why { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
+    .rec-risks { margin: 6px 0 0; padding-left: 16px; font-size: 12px; color: var(--error); }
+    .rec-note { margin: 10px 0 0; font-size: 11.5px; color: var(--faint); }
     .chart-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 18px; box-shadow: var(--shadow); overflow-x: auto; }
     .chart-card h2 { font-size: 13.5px; margin: 0 0 8px; }
     .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
@@ -197,6 +216,14 @@
       <p id="macro-summary">Loading briefing...</p>
     </section>
 
+    <section class="recs" id="recs-section" style="display:none;">
+      <div class="recs-head">
+        <h2>Daily Recommendations &mdash; Projected Movers</h2>
+        <span class="recs-sub">Top 3 projected upside picks &amp; primary stock to let go</span>
+      </div>
+      <div id="recs-content"></div>
+    </section>
+
     <section class="chart-card" id="chart-section" style="display:none;">
       <h2>Previous-Day Stock Move (%)</h2>
       <div id="perf-chart"></div>
@@ -247,6 +274,66 @@
       if (s.includes("positive")) return "pos";
       if (s.includes("negative") || s.includes("bearish")) return "neg";
       return "mixed";
+    }
+
+    function jumpToCard(id) {
+      const el = document.getElementById(`card-${id}`);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function renderRecommendations(recs) {
+      const sec = document.getElementById("recs-section");
+      const content = document.getElementById("recs-content");
+      if (!recs || (!recs.top_3_picks?.length && !recs.stock_to_let_go)) {
+        sec.style.display = "none";
+        return;
+      }
+      sec.style.display = "block";
+
+      const picksHtml = (recs.top_3_picks || []).map(p => `
+        <article class="rec-card up" onclick="jumpToCard('${esc(p.id)}')" title="Jump to ${esc(p.ticker)} details">
+          <div class="rec-top">
+            <span class="rec-rank">#${esc(p.rank)}</span>
+            <div class="rec-name">
+              <span>${esc(p.name)}</span>
+              <span class="ticker">${esc(p.ticker)}</span>
+            </div>
+            <span class="rec-proj up">${esc(p.projected_increase_pct)}</span>
+          </div>
+          <div class="badges">
+            <span class="badge ${badgeClass(p.stance)}">${esc(p.stance || "Bullish")}</span>
+            <span class="badge">Confidence: ${esc(p.confidence || "Medium")}</span>
+          </div>
+          <p class="rec-why">${esc(p.why)}</p>
+        </article>
+      `).join("");
+
+      let letGoHtml = "";
+      if (recs.stock_to_let_go) {
+        const g = recs.stock_to_let_go;
+        const risks = (g.key_risks || []).map(r => `<li>${esc(r)}</li>`).join("");
+        letGoHtml = `
+          <article class="rec-card down" onclick="jumpToCard('${esc(g.id)}')" title="Jump to ${esc(g.ticker)} details">
+            <div class="rec-top">
+              <span class="rec-rank down">LET GO</span>
+              <div class="rec-name">
+                <span>${esc(g.name)}</span>
+                <span class="ticker">${esc(g.ticker)}</span>
+              </div>
+              <span class="rec-proj down">${esc(g.projected_move_pct || "—")}</span>
+            </div>
+            <div class="badges">
+              <span class="badge neg">${esc(g.action || "Trim / Let Go")}</span>
+              <span class="badge">${esc(g.stance || "Bearish")}</span>
+            </div>
+            <p class="rec-why">${esc(g.why)}</p>
+            ${risks ? `<ul class="rec-risks">${risks}</ul>` : ""}
+          </article>
+        `;
+      }
+
+      const noteHtml = recs.methodology ? `<p class="rec-note">${esc(recs.methodology)}</p>` : "";
+      content.innerHTML = `<div class="recs-grid">${picksHtml}</div>${letGoHtml}${noteHtml}`;
     }
 
     function renderChart(companies) {
@@ -386,6 +473,7 @@
         alertEl.style.display = "none";
       }
 
+      renderRecommendations(data.recommendations);
       renderChart(data.companies || []);
       renderGrid();
     }
