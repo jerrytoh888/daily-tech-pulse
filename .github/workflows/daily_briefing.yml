@@ -1,0 +1,59 @@
+name: Daily Tech & AI Pre-Market Pulse
+
+on:
+  schedule:
+    # Runs at 12:30 UTC (08:30 EDT) and 13:30 UTC (08:30 EST) Mon-Fri;
+    # scheduler.py --cron-guard ensures only the true 08:30 AM ET hour executes.
+    - cron: '30 12,13 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Run even on weekends or US market holidays'
+        required: false
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  generate-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate pre-market briefing
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.force }}" = "true" ]; then
+            python3 fetch_and_analyze.py --force
+          else
+            python3 scheduler.py --cron-guard
+          fi
+
+      - name: Commit updated briefing to GitHub Pages (docs/)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/ docs/
+          if git diff --cached --quiet; then
+            echo "No new briefing changes to commit."
+          else
+            git commit -m "chore: update daily pre-market briefing ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Upload HTML briefing artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-tech-ai-briefing
+          path: reports/
