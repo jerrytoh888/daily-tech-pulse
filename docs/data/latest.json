@@ -347,5 +347,66 @@
         }
       ]
     }
-  ]
+  ],
+  "recommendations": {
+    "as_of_date": "2026-12-24",
+    "top_3_picks": [
+      {
+        "rank": 1,
+        "id": "nvidia",
+        "name": "Nvidia",
+        "ticker": "NVDA",
+        "action": "Top Upside Pick",
+        "projected_increase_pct": "+1.1% to +3.0%",
+        "projected_low_pct": 1.1,
+        "projected_high_pct": 3.0,
+        "confidence": "High",
+        "stance": "Bullish",
+        "why": "Ranks #1 on sentiment (+78, High conviction). Key driver: Reports of a potential $250B SpaceX AI chip order in 2027. Prior session: +4.36%."
+      },
+      {
+        "rank": 2,
+        "id": "spacex",
+        "name": "SpaceX",
+        "ticker": "SPCX",
+        "action": "Top Upside Pick",
+        "projected_increase_pct": "+0.9% to +2.5%",
+        "projected_low_pct": 0.9,
+        "projected_high_pct": 2.5,
+        "confidence": "High",
+        "stance": "Bullish",
+        "why": "Ranks #2 on sentiment (+62, High conviction). Key driver: Starship Flight 16 double-catch milestone reinforcing reusability lead. Prior session: +3.03%."
+      },
+      {
+        "rank": 3,
+        "id": "tesla",
+        "name": "Tesla",
+        "ticker": "TSLA",
+        "action": "Top Upside Pick",
+        "projected_increase_pct": "+0.5% to +1.3%",
+        "projected_low_pct": 0.5,
+        "projected_high_pct": 1.3,
+        "confidence": "Medium",
+        "stance": "Neutral-Positive",
+        "why": "Ranks #3 on sentiment (+28, Medium conviction). Key driver: Bank Q4 delivery estimates (482.5k\u2013510k) sitting above 477k consensus. Prior session: +0.47%."
+      }
+    ],
+    "stock_to_let_go": {
+      "id": "meta",
+      "name": "Meta Platforms",
+      "ticker": "META",
+      "action": "Trim / Let Go",
+      "projected_move_pct": "-0.8% to +0.2%",
+      "projected_low_pct": -0.8,
+      "projected_high_pct": 0.2,
+      "stance": "Neutral-Negative",
+      "conviction": "Low",
+      "why": "Weakest risk-adjusted setup in today's watchlist (sentiment -15, Neutral-Negative). Main drag: EU regulatory read-through from TikTok addictive-design fine. Prior session: -0.25%.",
+      "key_risks": [
+        "EU regulatory read-through from TikTok addictive-design fine",
+        "Lack of fresh near-term product catalyst vs. NVDA/ANT/SPCX"
+      ]
+    },
+    "methodology": "Heuristic ranking combining 24-hour headline sentiment score, conviction tier, prior-session price momentum, and catalyst/risk balance. Projected % ranges are directional scenario estimates \u2014 not guaranteed returns or financial advice."
+  }
 }

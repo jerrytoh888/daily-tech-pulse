@@ -13,6 +13,24 @@
     .meta { color: #94a3b8; font-size: 0.9rem; margin: 0; }
     .notice { margin-top: 12px; padding: 10px 14px; border-radius: 8px; background: #422006; color: #fde68a; border: 1px solid #854d0e; font-size: 0.9rem; }
     .macro { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; margin-bottom: 20px; }
+    .recs { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; margin-bottom: 20px; }
+    .recs-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+    .recs-header h2 { margin: 0; font-size: 1.1rem; }
+    .recs-sub { font-size: 0.82rem; color: #94a3b8; }
+    .recs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 12px; }
+    .rec-card { background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 12px 14px; }
+    .rec-card.up { border-left: 3px solid #22c55e; }
+    .rec-card.down { border-left: 3px solid #ef4444; background: #1c1419; border-color: #7f1d1d88; }
+    .rec-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .rec-rank { font-size: 0.72rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: #16a34a28; color: #4ade80; border: 1px solid #16a34a66; }
+    .rec-rank.down { background: #dc262628; color: #f87171; border-color: #dc262666; }
+    .rec-title { flex: 1; min-width: 110px; font-size: 0.95rem; }
+    .rec-proj { font-size: 0.88rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .rec-proj.up { color: #4ade80; }
+    .rec-proj.down { color: #f87171; }
+    .rec-why { margin: 4px 0 0; font-size: 0.85rem; color: #cbd5e1; }
+    .rec-risks { margin: 6px 0 0; padding-left: 18px; font-size: 0.8rem; color: #fca5a5; }
+    .rec-note { margin: 10px 0 0; font-size: 0.76rem; color: #94a3b8; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
     .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; }
     .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
@@ -24,6 +42,8 @@
     .chg { font-size: 0.85rem; font-weight: 600; }
     .badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
     .badge { font-size: 0.75rem; padding: 3px 8px; border-radius: 999px; background: #0ea5e922; color: #7dd3fc; border: 1px solid #0284c755; }
+    .badge.up { background: #16a34a22; color: #4ade80; border-color: #16a34a66; }
+    .badge.down { background: #dc262622; color: #f87171; border-color: #dc262666; }
     .badge.muted { background: #33415555; color: #cbd5e1; border-color: #475569; }
     .body, .impact { font-size: 0.9rem; margin: 8px 0; color: #cbd5e1; }
     .links { margin: 10px 0 0; padding-left: 18px; font-size: 0.82rem; }
@@ -47,6 +67,83 @@
     <section class="macro">
       <h2 style="margin:0 0 6px;font-size:1.05rem;">Executive Macro Synthesis</h2>
       <p style="margin:0;color:#cbd5e1;font-size:0.92rem;">A Santa rally lifted SPY +0.79% and QQQ +1.21% on Dec 23 as the US and China extended their trade truce by six months (to July 10, 2027) and China suspended broad rare-earth export controls. Single-stock action was dominated by reported $250B SpaceX–Nvidia AI chip order talks, pushing NVDA (+4.36%) and SPCX (+3.03%) higher, while ANT surged +10.92% on Wall Street backing despite an independent METR AI-watchdog safety report sparking shareholder investigation notices. Expect thinner liquidity and amplified headline moves during today&#x27;s 3.5-hour Christmas Eve session.</p>
+    </section>
+    
+    <section class="recs">
+      <div class="recs-header">
+        <h2>Daily Recommendations &mdash; Projected Movers</h2>
+        <span class="recs-sub">Top 3 projected upside picks &amp; primary stock to let go</span>
+      </div>
+      <div class="recs-grid">
+        
+            <div class="rec-card up">
+              <div class="rec-head">
+                <span class="rec-rank">#1</span>
+                <div class="rec-title">
+                  <strong>Nvidia</strong>
+                  <span class="ticker">NVDA</span>
+                </div>
+                <span class="rec-proj up">+1.1% to +3.0%</span>
+              </div>
+              <div class="badges" style="margin:6px 0;">
+                <span class="badge up">Bullish</span>
+                <span class="badge muted">Confidence: High</span>
+              </div>
+              <p class="rec-why">Ranks #1 on sentiment (+78, High conviction). Key driver: Reports of a potential $250B SpaceX AI chip order in 2027. Prior session: +4.36%.</p>
+            </div>
+            
+            <div class="rec-card up">
+              <div class="rec-head">
+                <span class="rec-rank">#2</span>
+                <div class="rec-title">
+                  <strong>SpaceX</strong>
+                  <span class="ticker">SPCX</span>
+                </div>
+                <span class="rec-proj up">+0.9% to +2.5%</span>
+              </div>
+              <div class="badges" style="margin:6px 0;">
+                <span class="badge up">Bullish</span>
+                <span class="badge muted">Confidence: High</span>
+              </div>
+              <p class="rec-why">Ranks #2 on sentiment (+62, High conviction). Key driver: Starship Flight 16 double-catch milestone reinforcing reusability lead. Prior session: +3.03%.</p>
+            </div>
+            
+            <div class="rec-card up">
+              <div class="rec-head">
+                <span class="rec-rank">#3</span>
+                <div class="rec-title">
+                  <strong>Tesla</strong>
+                  <span class="ticker">TSLA</span>
+                </div>
+                <span class="rec-proj up">+0.5% to +1.3%</span>
+              </div>
+              <div class="badges" style="margin:6px 0;">
+                <span class="badge up">Neutral-Positive</span>
+                <span class="badge muted">Confidence: Medium</span>
+              </div>
+              <p class="rec-why">Ranks #3 on sentiment (+28, Medium conviction). Key driver: Bank Q4 delivery estimates (482.5k–510k) sitting above 477k consensus. Prior session: +0.47%.</p>
+            </div>
+            
+      </div>
+      
+            <div class="rec-card down">
+              <div class="rec-head">
+                <span class="rec-rank down">LET GO</span>
+                <div class="rec-title">
+                  <strong>Meta Platforms</strong>
+                  <span class="ticker">META</span>
+                </div>
+                <span class="rec-proj down">-0.8% to +0.2%</span>
+              </div>
+              <div class="badges" style="margin:6px 0;">
+                <span class="badge down">Trim / Let Go</span>
+                <span class="badge muted">Neutral-Negative</span>
+              </div>
+              <p class="rec-why">Weakest risk-adjusted setup in today&#x27;s watchlist (sentiment -15, Neutral-Negative). Main drag: EU regulatory read-through from TikTok addictive-design fine. Prior session: -0.25%.</p>
+              <ul class="rec-risks"><li>EU regulatory read-through from TikTok addictive-design fine</li><li>Lack of fresh near-term product catalyst vs. NVDA/ANT/SPCX</li></ul>
+            </div>
+            
+      <p class="rec-note">Heuristic ranking combining 24-hour headline sentiment score, conviction tier, prior-session price momentum, and catalyst/risk balance. Projected % ranges are directional scenario estimates — not guaranteed returns or financial advice.</p>
     </section>
     <section class="grid">
       
