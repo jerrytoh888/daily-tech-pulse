@@ -1,0 +1,104 @@
+{
+  "platform_name": "Daily Tech & AI Pre-Market Pulse",
+  "market_timezone": "America/New_York",
+  "local_timezone": "Asia/Kuala_Lumpur",
+  "report_time_et": "08:30",
+  "market_open_time_et": "09:30",
+  "market_close_time_et": "16:00",
+  "early_close_time_et": "13:00",
+  "lookback_hours": 36,
+  "max_articles_per_company": 8,
+  "companies": [
+    {
+      "id": "nvidia",
+      "name": "Nvidia",
+      "ticker": "NVDA",
+      "exchange": "NASDAQ",
+      "sector": "AI Semiconductors",
+      "query": "Nvidia NVDA stock news"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "ticker": "ANT",
+      "exchange": "NASDAQ",
+      "sector": "Frontier AI & Enterprise",
+      "query": "Anthropic ANT AI stock news"
+    },
+    {
+      "id": "alphabet",
+      "name": "Alphabet-A",
+      "ticker": "GOOGL",
+      "exchange": "NASDAQ",
+      "sector": "AI Cloud & Search",
+      "query": "Alphabet Google GOOGL stock news"
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "exchange": "NASDAQ",
+      "sector": "EVs, Autonomy & Robotics",
+      "query": "Tesla TSLA stock news"
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "ticker": "SPCX",
+      "exchange": "NASDAQ",
+      "sector": "Aerospace & Satellite AI",
+      "query": "SpaceX SPCX Starship Starlink stock news"
+    },
+    {
+      "id": "meta",
+      "name": "Meta Platforms",
+      "ticker": "META",
+      "exchange": "NASDAQ",
+      "sector": "Social AI & Advertising",
+      "query": "Meta Platforms META stock news"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "ticker": "AMZN",
+      "exchange": "NASDAQ",
+      "sector": "Cloud (AWS) & Logistics",
+      "query": "Amazon AMZN AWS stock news"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "ticker": "MSFT",
+      "exchange": "NASDAQ",
+      "sector": "Enterprise AI & Cloud",
+      "query": "Microsoft MSFT Copilot Azure stock news"
+    }
+  ],
+  "us_market_holidays": [
+    "2026-01-01",
+    "2026-01-19",
+    "2026-02-16",
+    "2026-04-03",
+    "2026-05-25",
+    "2026-06-19",
+    "2026-07-03",
+    "2026-09-07",
+    "2026-11-26",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-02-15",
+    "2027-03-26",
+    "2027-05-31",
+    "2027-06-18",
+    "2027-07-05",
+    "2027-09-06",
+    "2027-11-25",
+    "2027-12-24"
+  ],
+  "us_early_close_dates": [
+    "2026-11-27",
+    "2026-12-24",
+    "2027-11-26"
+  ]
+}
