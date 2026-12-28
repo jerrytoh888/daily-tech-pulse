@@ -61,12 +61,32 @@ def print_schedule(cfg: dict) -> None:
     print(f"  30 12,13 * * 1-5 python3 {ROOT / 'scheduler.py'} --cron-guard")
 
 
-def is_scheduled_minute_et(cfg: dict, tolerance_minutes: int = 10) -> bool:
+def should_run_cron_guard(cfg: dict, early_grace_minutes: int = 10, late_cutoff_hour: int = 11, late_cutoff_minute: int = 30) -> tuple[bool, str]:
+    """
+    Allow delayed GitHub Actions cron triggers while guaranteeing at most one
+    report per US trading day (prevents the duplicate 12:30/13:30 UTC cron
+    from overwriting or re-running once today's briefing exists).
+    """
     et_tz = ZoneInfo(cfg["market_timezone"])
     now_et = dt.datetime.now(et_tz)
+    holidays = set(cfg.get("us_market_holidays", []))
+
+    if now_et.weekday() >= 5 or now_et.date().isoformat() in holidays:
+        return False, f"Skipping {now_et.date().isoformat()}: US stock market is closed."
+
+    report_path = ROOT / "reports" / f"{now_et.date().isoformat()}.json"
+    if report_path.exists():
+        return False, f"Report for {now_et.date().isoformat()} already exists; skipping duplicate run."
+
     hour, minute = map(int, cfg["report_time_et"].split(":"))
-    target = now_et.replace(hour=hour, minute=minute, second=0, microsecond=0)
-    return abs((now_et - target).total_seconds()) <= tolerance_minutes * 60
+    earliest = now_et.replace(hour=hour, minute=minute, second=0, microsecond=0) - dt.timedelta(minutes=early_grace_minutes)
+    latest = now_et.replace(hour=late_cutoff_hour, minute=late_cutoff_minute, second=0, microsecond=0)
+
+    if now_et < earliest:
+        return False, f"Too early ({now_et.strftime('%H:%M %Z')} < {earliest.strftime('%H:%M %Z')}); waiting for pre-open window."
+    if now_et > latest:
+        return False, f"Past pre-open catch-up window ({now_et.strftime('%H:%M %Z')} > {latest.strftime('%H:%M %Z')}); skipping."
+    return True, f"Within pre-open window ({now_et.strftime('%H:%M %Z')}); running generator."
 
 
 def run_generator() -> int:
@@ -76,16 +96,17 @@ def run_generator() -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Schedule briefing 1 hour before US market open.")
     parser.add_argument("--print-next", action="store_true", help="Show next scheduled run and cron snippet.")
-    parser.add_argument("--cron-guard", action="store_true", help="Only execute if current ET time matches 08:30 ET.")
+    parser.add_argument("--cron-guard", action="store_true", help="Run once per trading day between 08:20 and 11:30 ET.")
     parser.add_argument("--daemon", action="store_true", help="Run continuously, waking at 08:30 ET each trading day.")
     args = parser.parse_args()
 
     cfg = load_config()
 
     if args.cron_guard:
-        if is_scheduled_minute_et(cfg):
+        should_run, reason = should_run_cron_guard(cfg)
+        print(reason)
+        if should_run:
             return run_generator()
-        print("Outside 08:30 ET window (likely DST offset hour); skipping.")
         return 0
 
     if args.daemon:
