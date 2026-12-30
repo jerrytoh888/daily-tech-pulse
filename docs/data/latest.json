@@ -1,64 +1,64 @@
 {
-  "report_date": "2026-12-29",
-  "previous_trading_date": "2026-12-28",
-  "generated_at_et": "2026-12-29 08:30 EST",
-  "generated_at_local": "2026-12-29 21:30 +08",
+  "report_date": "2026-12-30",
+  "previous_trading_date": "2026-12-29",
+  "generated_at_et": "2026-12-30 08:28 EST",
+  "generated_at_local": "2026-12-30 21:28 +08",
   "market_session_note": "",
-  "executive_summary": "Tracked 8 US tech/AI leaders ahead of the 2026-12-29 open. Average headline sentiment score: +42. All RSS feeds retrieved cleanly.",
+  "executive_summary": "Tracked 8 US tech/AI leaders ahead of the 2026-12-30 open. Average headline sentiment score: +12. All RSS feeds retrieved cleanly.",
   "recommendations": {
-    "as_of_date": "2026-12-29",
+    "as_of_date": "2026-12-30",
     "top_3_picks": [
       {
         "rank": 1,
-        "id": "nvidia",
-        "name": "Nvidia",
-        "ticker": "NVDA",
+        "id": "spacex",
+        "name": "SpaceX",
+        "ticker": "SPCX",
         "action": "Top Upside Pick",
         "projected_increase_pct": "+1.3% to +3.3%",
         "projected_low_pct": 1.3,
         "projected_high_pct": 3.3,
         "confidence": "High",
         "stance": "Bullish",
-        "why": "Ranks #1 on sentiment (+100, High conviction). Key driver: NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada."
+        "why": "Ranks #1 on sentiment (+100, High conviction). Key driver: SpaceX Now Makes More From AI Than From Rockets and Starlink Combined - 24/7 Wall St."
       },
       {
         "rank": 2,
-        "id": "anthropic",
-        "name": "Anthropic",
-        "ticker": "ANT",
+        "id": "amazon",
+        "name": "Amazon",
+        "ticker": "AMZN",
         "action": "Top Upside Pick",
         "projected_increase_pct": "+1.3% to +3.3%",
         "projected_low_pct": 1.3,
         "projected_high_pct": 3.3,
         "confidence": "High",
         "stance": "Bullish",
-        "why": "Ranks #2 on sentiment (+100, High conviction). Key driver: Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool."
+        "why": "Ranks #2 on sentiment (+100, High conviction). Key driver: Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks - Yahoo Finance."
       },
       {
         "rank": 3,
-        "id": "alphabet",
-        "name": "Alphabet-A",
-        "ticker": "GOOGL",
+        "id": "microsoft",
+        "name": "Microsoft",
+        "ticker": "MSFT",
         "action": "Top Upside Pick",
         "projected_increase_pct": "+1.3% to +3.3%",
         "projected_low_pct": 1.3,
         "projected_high_pct": 3.3,
         "confidence": "High",
         "stance": "Bullish",
-        "why": "Ranks #3 on sentiment (+100, High conviction). Key driver: Alphabet Inc - GOOGL 6 1/4 05/15/29 (NASDAQ:GOOGM) Fits a GARP Investing Screen - ChartMill."
+        "why": "Ranks #3 on sentiment (+100, High conviction). Key driver: Microsoft Stock Is Approaching a Potential Turning Point. Here\u2019s What Comes Next. - 24/7 Wall St."
       }
     ],
     "stock_to_let_go": {
-      "id": "meta",
-      "name": "Meta Platforms",
-      "ticker": "META",
+      "id": "anthropic",
+      "name": "Anthropic",
+      "ticker": "ANT",
       "action": "Trim / Let Go",
-      "projected_move_pct": "-2.2% to -0.0%",
-      "projected_low_pct": -2.2,
-      "projected_high_pct": -0.0,
+      "projected_move_pct": "-3.0% to -0.2%",
+      "projected_low_pct": -3.0,
+      "projected_high_pct": -0.2,
       "stance": "Bearish",
       "conviction": "High",
-      "why": "Weakest risk-adjusted setup in today's watchlist (sentiment -67, Bearish). Main drag: Weaker relative sentiment and fewer near-term upside catalysts.",
+      "why": "Weakest risk-adjusted setup in today's watchlist (sentiment -100, Bearish). Main drag: Weaker relative sentiment and fewer near-term upside catalysts.",
       "key_risks": [
         "Weaker relative sentiment and fewer near-term upside catalysts."
       ]
@@ -76,14 +76,14 @@
       "prev_close": null,
       "prev_change_pct": null,
       "stance": "Bullish",
-      "sentiment_score": 100,
+      "sentiment_score": 50,
       "conviction": "High",
       "expected_move_bias": "+1.0% to +3.0% bias",
-      "summary": "Key previous-day headlines: NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada | Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Motley Fool | Is Elon Musk\u2019s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch - Yahoo Finance",
-      "stock_impact_analysis": "Automated headline balance reads Bullish (score +100; 1 positive / 0 negative signals). Expect +1.0% to +3.0% bias at the open, subject to index futures and pre-market volume.",
+      "summary": "Key previous-day headlines: NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada | Prediction: Nvidia Will Be Worth This Much by Year-End 2027 - The Motley Fool | Jensen Huang makes a $126 million move with his Nvidia stock - TheStreet",
+      "stock_impact_analysis": "Automated headline balance reads Bullish (score +50; 3 positive / 1 negative signals). Expect +1.0% to +3.0% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
         "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Motley Fool"
+        "Prediction: Nvidia Will Be Worth This Much by Year-End 2027 - The Motley Fool"
       ],
       "risks": [],
       "articles": [
@@ -91,49 +91,49 @@
           "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "2026-12-29T02:45:28+00:00"
+          "published": "2026-12-30T11:45:48+00:00"
         },
         {
-          "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlQwM0o1YjBkUDFJMnhmLWV6QWE0c0hmNl83YXpHN3BFRWd1S0FCMU5BVjdXOW5zUzRhOFZ5U2h5a0lyeFlQRkNqbmhIOVV3ZUMtRHg4VnlRYTVzeDdtNW1NYUF6c2Rta1p0SU9XR2o4RUdyc0xxTjRoSzZTN3AteVEyb0FBcmoyZlYxaC1qR0ZJSEVQNkVxa0VzTQ?oc=5",
+          "title": "Prediction: Nvidia Will Be Worth This Much by Year-End 2027 - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2h4ZTUtZEEtaWhtRlJ0X2Z6U0JzWk95MG9aVDVVazd4dFExX0I1RThaSENUU19jZmVoZHU1UXR1Z0ZUWmlXNDFMMmMwSlpudjRsRHhZNTVnRDFMYnZfMHZBUEJfcmRpblF1am5FVFozcVl3X2hrMkJ4czZDQ0NBc25rU2poQVpGWFFuaVBRMDlPbU1t?oc=5",
           "source": "The Motley Fool",
-          "published": "2026-12-29T09:53:02+00:00"
+          "published": "2026-12-30T12:43:01+00:00"
         },
         {
-          "title": "Is Elon Musk\u2019s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEhLQzg2UHMyWXUxekRhbVF3eFJqRG9MOUwzd05YWmlTbUdibUhVcjRXZEluQ1pzcWNab1pheTJtWFVSMFAtRzdTODZGNG12bnNNQ3VFTGgyd25LYVR5VnNKc2lvbjQtVTZLTURQZGxqa2xUdXdnZkF0YmEyOWp3alJKdkFxVVJ1UXBqLWF4TGFwMUNVdnh2Vg?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29T12:04:11+00:00"
+          "title": "Jensen Huang makes a $126 million move with his Nvidia stock - TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1JERF9hemdoekliN2xQOUEwdk5saFFEZV9tZ0pKWG1XUGVIejJGcE9fSnV2OHBybl9VZUhfR2JfUzJMNDlwR3JzNkg1SFJYak93bWFyZm5oR2h3WHpmczRxTElqZmZ3d0ZtTTNKcHFDaC1lNU8xN0JXMk4zMDZTdjZwODN1T0MwbG0zSmVabVJxWHRteC1WMHhxZjdxYUtfUWJwdA?oc=5",
+          "source": "TheStreet",
+          "published": "2026-12-30T12:07:00+00:00"
         },
         {
-          "title": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlU3UE93bjI4MWdhN3FaTkJ4UXg0MmpER2pMclF5NjFKM0xNcURDREtuSnNqZThzVXM0amZXbmtzR3lWQURrb0MwUjNVS0dLZjhuOW90X0k0T1hMeEIyS3M5ZGp5ZjJlaEdfZ0FYVTdVZDZ1Y05wVWtFMmlORGVkX0ZTOERfanF3WVRlNF95NTVLY0tnQ21BT2hnOG5OU3dwMHhaSm0tWmJoY2JfUVBUeF9uQXFjQVJaUlZn?oc=5",
-          "source": "Seeking Alpha",
-          "published": "2026-12-29T08:27:42+00:00"
+          "title": "Should You Buy Nvidia Stock Before Jan. 5? - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Rb3NKUERIOGdSZ2U5d2g3RVRvUjRXTGFYRUVxLTNpWkhkTzBMYmtIamVQcWVuNUg4clVUbldhdkZjMVVKRGVndWs2VGFpWk1zT1lIR2NSQmt5MVhkYnFpdFExMWhwUXo5Z0lwZFBFNGtMemhPTmc?oc=5",
+          "source": "Nasdaq",
+          "published": "2026-12-30T09:22:00+00:00"
         },
         {
-          "title": "Nvidia Stock: Wall Street Sees 61% Upside from Here as Valuation Looks Attractive - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclBKTGR5WnhRcjdLaUcwck5VbDN0ZzlWNllrR1RseVpldUx3R0x5S3h1QWV5ZHc2UUNuc1JtVXJyaWtvZ2RXRzlybzVLRXVzaEZmQXhOS2tpREtnTy01M3ZnUERZUnFyVHBvNlQwd3BWeDNTT1lVa3JOdDhHLTliQ1J2X1VjUlhqc3JpQjNBWGM0dlVmUXRkTkw5M2Ixa19YeXF0V1VHdXNpelNXQWwwcExrLTd2djFsbFZrd00xajQ?oc=5",
+          "title": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027. - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWVoT0VEOWMwemh5YkFXcXpfMDJaajdVTkI3TS1wMDdfR3ZqTkJrSHZ3c0MyU1VNay0xQjliTU1UakZxZXp1aWIxdWtjRFFUVXdYX2tCS0Fwa1pILXBpU0dKTmNGeGNSUGJ3bkVTSDhUaEtlbHE2a2VmdkZxdTd3QUlVbmJpZXktWTVvSDEzc0FOcHpZNkk1QW5EcnFkZnJHbEtVdjc2RXRld3dQbjA1UjR1TnRNQlJ2TEZoRWl4OA?oc=5",
           "source": "Barchart.com",
-          "published": "2026-12-28T16:50:58+00:00"
+          "published": "2026-12-29T19:55:08+00:00"
         },
         {
-          "title": "Jensen Huang\u2019s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNTBNVzdMWjVReTV4NjdUcEdla0NIOUJzbm9rTXd6YndKdmVja2xxOXUtRUtXVmF6ZVQ1T0c3MlRmMVlKZjItNUREY3BaODBDMFRPdUt2REd6cmRQcFlpaGpZd1pFMC1LeEkzMnNHYV9YMUlPSUZQVElGR1pFS21zUnhLZkt3Mk1SbGlCa2Y3dFltRWE3MENaSHZxaDZxSnJaUHJNX0lZd1FSMFJFNWZhQWpWMHhGZllFUkZOZnE3SVQyMXRSQnNYVWFZRVUwb29JNG1WUHFTeGh4RkxIODN5UTMyeTB5SlJVNnVCWEtBMS14OEM0VjA0?oc=5",
-          "source": "The Globe and Mail",
-          "published": "2026-12-29T12:33:04+00:00"
+          "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVExzcUVFMGV2OVEzLXI1QXpaeUU0ZXZNTEdteWR3SWxWVHdiYWZqS2U5ZXIzcW9zU0NRZXdJbGwwLXNGMnd2bDdIQ0xwWEQwS05fVE01QTBDUFhROEo2ZjkwMS1GZnpaVkd3VDdEeWRmR0pjbFhUNlJBUjZwTERLRlpGSGp0Z1FuMEJFZDdKOVlaZGk1QWRBX214bVgwYVVMLWtZSU15YTl5SXE5UWhNY1FrdEE2bFRTNWJwcnhqc1hVWkdHeEhMUS1Qaw?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-30T06:00:02+00:00"
         },
         {
-          "title": "What's Going On With NVIDIA Stock Tuesday? - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakgtUERoNXB5Z2ZUOUoyb1V6TXNmalF4X3RpaGh3MEt6VDBtaDhXcThtZFRILV91NXAzMWFjUno4RzR3UjlaRENkdFVrREp2TGZPRzBhZlNSdXJ0WlhPNkt6VTI5d0tGLWhsMloxR2dubFJJaXdReDM3WjZQeEZkMTkzRlZtaUxKeU00dk93U180ZTdZVUxyOWxOYw?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-29T11:48:05+00:00"
+          "title": "Is Elon Musk\u2019s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch - BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92SlY1YjM5LXpGb1VncGkwbjdMTDlaTjNibDA5cnp5clYwRHdxeU1scGl3Sml2NDh2c2pYQzB2bE5LekloTTlaZXlSSHEtRWFUWTI3ZUkyU1cyYmRpdVFwbG1Jb3ZXWHE4VGNsczhrNA?oc=5",
+          "source": "BeInCrypto",
+          "published": "2026-12-29T17:07:13+00:00"
         },
         {
-          "title": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28) - Gotrade",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQU52c0JqT1RwTnhGUTBEMHJ6aDc3c2ZfaklzdzFQaGNIWFppNFBGX01OS0E5RWlLQUh5aDI0eGRGNEZiTFF5d1A2QmJvTUlGTDZTTVhiVkdKMU1peUpKQWpWbWlnYlJwdDBrYlF4NWhoZnNyeVJQRFpUazdudGMzOA?oc=5",
-          "source": "Gotrade",
-          "published": "2026-12-29T03:00:00+00:00"
+          "title": "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2FhclZfaE9fdi1tTV9WTHJia1o5YUZ4bl9yUzRtNGZweGd1VDBFODdvcjZER3NvanlnRE54NzgxU2lVZWV6N3EydnVLOGJ4WnVQYUJQOUpHQU8zaEJhUGo1RXZLZ3VLY0R0LW9RUm4xYlNCUlRQZmFpNmZOLWlnSHZoVTFyTTNTbFBiUVJn?oc=5",
+          "source": "Seeking Alpha",
+          "published": "2026-12-30T03:23:26+00:00"
         }
       ]
     },
@@ -145,65 +145,65 @@
       "sector": "Frontier AI & Enterprise",
       "prev_close": null,
       "prev_change_pct": null,
-      "stance": "Bullish",
-      "sentiment_score": 100,
+      "stance": "Bearish",
+      "sentiment_score": -100,
       "conviction": "High",
-      "expected_move_bias": "+1.0% to +3.0% bias",
-      "summary": "Key previous-day headlines: Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool | \u201cAnthropic Has Lost the Plot\u201d Over a Hidden Claude Desktop Test, per Gary Marcus. Enterprise Buyers Will Notice - Yahoo Finance | Anthropic Stock $155: 303 Million Shares Unlock on 5 January - FinanceFeeds",
-      "stock_impact_analysis": "Automated headline balance reads Bullish (score +100; 1 positive / 0 negative signals). Expect +1.0% to +3.0% bias at the open, subject to index futures and pre-market volume.",
+      "expected_move_bias": "-1.0% to -3.0% bias",
+      "summary": "Key previous-day headlines: Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history - Yahoo Finance Australia | Anthropic, PBC (ANT) stock price, news and earnings - Quantisnow | Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them. - The Motley Fool",
+      "stock_impact_analysis": "Automated headline balance reads Bearish (score -100; 0 positive / 1 negative signals). Expect -1.0% to -3.0% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
-        "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
-        "\u201cAnthropic Has Lost the Plot\u201d Over a Hidden Claude Desktop Test, per Gary Marcus. Enterprise Buyers Will Notice - Yahoo Finance"
+        "Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history - Yahoo Finance Australia",
+        "Anthropic, PBC (ANT) stock price, news and earnings - Quantisnow"
       ],
       "risks": [],
       "articles": [
         {
-          "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-29T01:00:00+00:00"
+          "title": "Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZNDJHdklDUkJzQzYxTWNxTHBSY2JsM0FmM2JYNlFmQVBDSDBPelJPc3A4eWU3LTgwcG16Nll3NDlHTWN3LUlEM2YtUlZhUUw0?oc=5",
+          "source": "Yahoo Finance Australia",
+          "published": "2026-12-30T11:14:55+00:00"
         },
         {
-          "title": "\u201cAnthropic Has Lost the Plot\u201d Over a Hidden Claude Desktop Test, per Gary Marcus. Enterprise Buyers Will Notice - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnBLZ2ZXX1VsWDJQdXczenFoeXFVRTZ1cDhYbTJIaW80RHdUd2NVejlWUTBkVk9YenVjdmdXX3BndDRhamFBalBQbEVqcnBLc1dRQ25YNXBqb19DdDdUS2lRVy1pX2IwcUw0ZHdidVNVWGhyS211Y2pqNm5Xd0NzYURCYV9ZVy1UY29FQzVLMU1lbGtmcTJJQk1pdw?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29T10:50:19+00:00"
-        },
-        {
-          "title": "Anthropic Stock $155: 303 Million Shares Unlock on 5 January - FinanceFeeds",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdnY5bllDakN2OHZRYU1lLVNZa1EyRHRGTXYzN3lfeFVtTXFUV3FlRU5GbThhOVhmZlNDdHZqZkNUVlg2ZVgtS1MxdS1HUGI3cVhEaU82MXFwTEtmVWZGdUdySGpXT25mOTV1N25COEJrNTctRlRJMF9sRjZ4bzk3WmhDZUFWcGNJQ0w2WkZJS18zSHM3TDc4LXlfZF9HejZldGc4YTlwbDVVdkQtNU5pMw?oc=5",
-          "source": "FinanceFeeds",
-          "published": "2026-12-29T13:20:25+00:00"
-        },
-        {
-          "title": "Daniel Newman Says Open Source Will Not Rule AI Economics - Anthropic (NASDAQ:ANT) - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczFYQ2dPNDJNWEFIWmsxa2l4dV9CVEIycnk1cUthMV8xcVRMbEFBbWZfOVMzWktxWjdtcHUweUdhM2hkazlhRW9MV2VsZjRKc1BfeHBGdWs4NGVjc3JPbW1vcFRRU2VVOXZ5RVVJdHkwOTBJbml4czB2R1RHLWE0aFI1NFhfVXpvUlViOGMwWEREOXFFZXI2MXdSdVBxSEFXWHA5MUQwdjlyMDJJZkpTYXpoRENBZGdJZ2xsS3RiQXFFUy1vYUl3Sw?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-29T08:34:04+00:00"
-        },
-        {
-          "title": "Chip Exports Bill In Focus As Attention Shifts To CES, Anthropic Lockup Expiry In January - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVklLdUp0Z2thQjJmT244MTNvZ3U4ZWtTR0J5eUtJdlIzZ1Z5d1prSHpKckdjSFlmNks3UGQxR1BNNER1d1p6X3ZhSWdXNm9HOW50U1dVM0pTN0lFV2RJR3VGWHBmUDl1V2hyUVRSSzltblN0TEZZWlBYQUcxUTFCUmhiMkRvR2R5WE5obklGOXVyZUVTTXl6ZU5FYXQweVNlNlJ6VFFiaS12QVFQRTVNMllESUt1TTd1SFhyMk91MVR1MWRuWkthR0pnSkR1dURIZG16T2dyTEtQanNZY0tDa3p1eW5OTGM?oc=5",
-          "source": "Stocktwits",
-          "published": "2026-12-29T09:17:51+00:00"
-        },
-        {
-          "title": "\u2018Right, It Would Be a Short, and It Is Getting Close,\u2019 Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTDN6TXJublpGZXo2clBYa1dOQ014Rl9VaTdKR09pU1NwcHNPVGxwNTZ1Z3A3VHRwdG5MZGVrSThYeXZ1QWg2ckthV3ZfdG4xRFVTdXlsUF9KWUpJWEl3dHdhWGt1TXB6OVk3Q0ppNWE0dGZiN3NWWUN6TUpMX3QzLW5tZ1p6Q2ItWUppN3B3NzZxSlBybzdiVnB3bGlXX2xyTFIxdG4yNkRNRjRuc28yLTZGd3RjWTBRSGhNeGl4cGtLRDlPRXZZX1k2bEc2c1RUbmZLU1pDZTU5bS1vNWNpelZIQXpVMFZIZEs5LXRPUXc5TTRCUkYwVkNVVXdpRFZ4cGR4cDFrNlNkYzB1UV96ckVUUlg1aDg3ek9LV0dXR09TdEJEakpwaFNqM3Q?oc=5",
-          "source": "The Globe and Mail",
-          "published": "2026-12-28T17:14:25+00:00"
-        },
-        {
-          "title": "Anthropic Jumps 48% in a Month: Buy, Sell or Hold the Stock? - Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFRLT3RuaWh3RkI4cjlIU0lONVlzVlNqZmNDMEJDdWxCcnk4SkVKSkRwSzJCQWpyUHhKYUhwQkZzbEJrMnAwQ091TUUzX244TnRJb1p5U0huZThOOHZNbHoyNXVHUmJlTFNWUGxLMVZ1MXc2dFQwWDJtMVY5dWZNMkREcUpzbjRHRGxjNUZTY09NTmRVNkM1UlBjeTNhZw?oc=5",
-          "source": "Zacks Investment Research",
-          "published": "2026-12-28T17:01:25+00:00"
-        },
-        {
-          "title": "Everli Joins Anthropic\u2019s Claude Partner Network to Bring AI to Grocery Retailers - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEF1M0ZISkMySERRNEt5MU45cS11WXVqNTUyT3hHc2w2djlSTjFzcF9FcVp3UWl0UVBDZlJ6T1RMUERyY1FTUm1JakRrTWtHX2RDSDh3MlpKVTJmZ2NxWG5vR0YxY1BuTXQwQlFPdUdNbGlSSEFsZ0lzQURONTNlLXRILVY3aDN6ZjQzTWVoRUVLMkpLWkxOXzJDd250aWNmR1hzMG1udw?oc=5",
+          "title": "Anthropic, PBC (ANT) stock price, news and earnings - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZ1FaTGxfckhBdnUwMTZNZllKREVSVHcyQzVLMHhaS0ZUQTdWYTBSZW8wNW5UdXlkelEtMWpqdW1fZm52emdSRkl6UFZrMmM?oc=5",
           "source": "Quantisnow",
-          "published": "2026-12-28T17:46:21+00:00"
+          "published": "2026-12-30T08:07:39+00:00"
+        },
+        {
+          "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUEpad3J0dzBObkZpRldjcmg5Yk5YX3pDVDczOWgwQkg0MFFjUEY0WHUyR3hwZ21FTF9Sa1BHMUw2YWFNaEZjSFl6aFdtd0R6bjJfQnIyWmJGSlNQa01Gek9YaHV0LUN2N3dnaHpkdU9MQ2RZVlp3dm9nZmxZYVJLbHpLQnNRWWFpU2xyUGRYb2QtcDRRcUN4R1RtY3hLRFZSS3p1aHRHYlJvYW5tMjZja1pRVXdMOFRrN0dEa1UxNTNUNGhRSE1wYV9TM0RZeEN2UTFSc1RwRzBEVklaS2ttSFJpWi1mcHRaRmZhSg?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-30T10:06:01+00:00"
+        },
+        {
+          "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling - BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHb3RLeEtQOWM2a3RuNmhIT0VkWDFlbHlBc0lXbG1EV2JFOGNrNGk0VWR0Z1cyRzZQcUJLcDBnaGxkSmhiUVdPNDhUUDhxbnQwdXZOakt0U0dBSlk3dzV3NmZOQ3pseUQ3ckhSRWdCT0xZZnNHY3hV?oc=5",
+          "source": "BeInCrypto",
+          "published": "2026-12-30T04:28:38+00:00"
+        },
+        {
+          "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "2026-12-29T21:32:31+00:00"
+        },
+        {
+          "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbzkyVGlMa0V1cTdWSUJmUjdUalcyclJ5UXk2aGp4T0dwMDZzeGg3ajk4VGtISzh1MmdjUmpZRGZjNmxMYmxPaXJkU1phQmZudFZxS1lFT256UjVhTWtrWWFmV2ptV2gxN29kNlphWko4bmRVWXhRSzNzb0kxclRYeFZEZVdweHJ5a3A2QXlSSnRqUkwyb0VsNElWNXlBNFBZaEhNSkZWRTA4cWZQd1ROOG9LYmNSREpZelhjSzkwRmNGNElWOWlzb3oxRDlnYUxqeU5ZbWd3Y29TQzl2bl9lM3ctTWo0MVlON0tLUlFB?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-29T17:52:00+00:00"
+        },
+        {
+          "title": "Anthropic vs. Alphabet: Which AI Stock Has the Edge Right Now? - Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXlxWXBCUTMtRzNsam82R1B0TkdrLWJRdHlPNnJOUFYtWHNhaEtjMGdfVzV1V0VTUEZXLUtDNWd2eTlBUTBvVVNGazdkT0xYWjhBTUstd1R3dGo3bmI4ZWhrdWdZZ1U1Ym8wZ0Jjc21XdElUWkxjWFZ4cE9QcUlRWHBzSkFEQWluT05sWlg5YXF0MlFURFNtdzhxT1c3RExTdVE?oc=5",
+          "source": "Zacks Investment Research",
+          "published": "2026-12-29T17:10:11+00:00"
+        },
+        {
+          "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks - TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldMMFdZR09vRnNZc3RjNTNHdzQ0WHRsWE1wWkRYOWZiaHFzLWxQblo4b3o2cEdSSV9lRHZ5b1p0Z1hwVEJXVzF6REZ4OUNzaVg4RzRJU1h4OFp6Q0ZtWnRDSVczWXB0cjlkVHV3TXNrVk5ySjFTRVJxTGdLMmtvLUxudEsxcWRLWlZrQmNCak84V053bGFFZU93?oc=5",
+          "source": "TheStreet",
+          "published": "2026-12-29T17:13:00+00:00"
         }
       ]
     },
@@ -215,65 +215,65 @@
       "sector": "AI Cloud & Search",
       "prev_close": null,
       "prev_change_pct": null,
-      "stance": "Bullish",
-      "sentiment_score": 100,
+      "stance": "Bearish",
+      "sentiment_score": -71,
       "conviction": "High",
-      "expected_move_bias": "+1.0% to +3.0% bias",
-      "summary": "Key previous-day headlines: Alphabet Inc - GOOGL 6 1/4 05/15/29 (NASDAQ:GOOGM) Fits a GARP Investing Screen - ChartMill | Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - The Motley Fool | Alphabet Stock Has Plenty of Wall Street Support. But There\u2019s a Catch. - 24/7 Wall St.",
-      "stock_impact_analysis": "Automated headline balance reads Bullish (score +100; 3 positive / 0 negative signals). Expect +1.0% to +3.0% bias at the open, subject to index futures and pre-market volume.",
+      "expected_move_bias": "-1.0% to -3.0% bias",
+      "summary": "Key previous-day headlines: Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code - Yahoo Finance | Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold) - Seeking Alpha | GOOGL: SEC Form 8-K filed by Alphabet Inc. - Quantisnow",
+      "stock_impact_analysis": "Automated headline balance reads Bearish (score -71; 1 positive / 6 negative signals). Expect -1.0% to -3.0% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
-        "Alphabet Inc - GOOGL 6 1/4 05/15/29 (NASDAQ:GOOGM) Fits a GARP Investing Screen - ChartMill",
-        "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - The Motley Fool"
+        "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code - Yahoo Finance",
+        "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold) - Seeking Alpha"
       ],
       "risks": [],
       "articles": [
         {
-          "title": "Alphabet Inc - GOOGL 6 1/4 05/15/29 (NASDAQ:GOOGM) Fits a GARP Investing Screen - ChartMill",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlFOdGV4RTBEOWpWek9jV1IzUXRmSkdSYzR2QlIzZGFhT085akx5THgzMXhjc29CcFBTTXA4MnRlRjdvUk1tcHV3eWJVOXhtUE50X1JvdnZyMzctUm5TX1lTU1hXeHl0dUFJcktFWVp2c3k5ZHFNUkhET0lKTUR5WEJMdnNyUUltd1JyQ3Z4eElPOE1PWVBxamljWWlGZVlpU1VyN2FzcWRmM2ZSSzBRWU1KZkU1T3hSY1FrNmV3VUc4WUF1?oc=5",
-          "source": "ChartMill",
-          "published": "2026-12-29T12:40:52+00:00"
+          "title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTA1bVlYNjV2NHlvMzdkY3htR1c3djdCRXhCU2VEZDVnTXFpTVNqZVNDWmxyT0E5emx6Mnl3TWpMNi14eUVRZTNCSDdZZHdKd3FvbTIxRmtiSzRqQU0tby1nZ1hZdUNQMV9odHdfLUxvdkZ3RWtRbkV4RVE4TC1KX3RxZ0dsSDJ4dDg4TWJtV2JMX0Z0NEVhNklQWQ?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-30T11:45:34+00:00"
         },
         {
-          "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmozNDhkcmFScGFQaEx4UWZEZ3gxTGg1TlByajBDbW41V0loeXIwU2ZxM2tQU0ZQV2VqRmwtRmprenBLTm8zN0JQY2hkNHVmUW8tZVVrZEFHYUlZQy1SczhBWnpqN2hBMU1jdHpqMUlUYTNzNktnX2hrb1k4YXJhNm1vUHM2bTRYZ0RVVkxONzF5QmhsRHV6QnFmYllNd3puemhCYTBDc3JjdmVMMnVnNFMxT2dyaDRMbkxXbjhuQUJOdEJwTENBTHFsaEZwSGdZRllxQWxYSXJlUQ?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-29T10:23:02+00:00"
-        },
-        {
-          "title": "Alphabet Stock Has Plenty of Wall Street Support. But There\u2019s a Catch. - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdvMjhkYVlRMy15TUZKeUdMWEdfNzh6ZmlTZ0FnaS1UblE4Z1pQUExJMDhYSUxtOVpXT2Rma3lsZXk1M09FRl9Ga0FRVWFjblZQdUswUmlaYUk0WnhiUWtETlFPd0VtUUt4OFdhVkREWXNqV3NDWmVaaUtacXFDeGo2MEYzMk82WmJKUDI2ZjRvM200MlNxWjV4dnlyMkpkYk5zMlRiT0RFY3pIN1ZqVw?oc=5",
-          "source": "24/7 Wall St.",
-          "published": "2026-12-28T17:33:00+00:00"
-        },
-        {
-          "title": "The Best Quantum Computing Stock to Buy With $500 Right Now - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmpvWWVxQ2h1Vng0UFBoSW41bWlqQVBUQ0lWYWl4Y3FtR2hZRFYybEtsRWhlRDJSYkVZNS1ibGFfaVUxb3lEUGRDZnMwQ2ZBajluN3pBd2RBRGYtcVhVVXZfOEg2UDBJd1kxb2JSZzktSC1CM2tqUXBEdWZud1BRcVFsZWg?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-28T15:35:00+00:00"
-        },
-        {
-          "title": "Somebody Just Bought a Ton of GOOGL Call Options - An Unusual 2-Year Bet - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjJvRDR1X3BqUktJNVZuRDlQYmh3Nk5qS0FrREdOd3lhU3p3WEtmQ255ZEdBbkEzR2ZFNEh6TTBBY082UEtqTk05RnhnXzNJejZDQ04wdW5mZmtLRlBleVkxODk5WnlSMmZpeUpNb2NZQmJ3VVBRb2w3aW1EYzZIZmtmam0wR1ZsekZMV1pGSE4zZXNKVjN5TmJONE9pMXdNU2g1dlBDZlpLcnI5TDROVzJiSTU?oc=5",
-          "source": "Barchart.com",
-          "published": "2026-12-28T18:30:03+00:00"
-        },
-        {
-          "title": "What's Going On With Alphabet Stock Monday? - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzZYZ25RWVBqWXJlci1OeHVJczEzek91OHdhaHBvMkE3Q2h4Q0t1Y1hDeGFmT1p2RVhIRjA4OFhQcnRuaDN1ZldkLTFuNlNyZVBnSFVIV1JVYTJwTHhuWDU0WDlmc0M5QUtFbE1mcUdYWGQ0Y2FFcXBmcUtNRlBLdHUxTE5VMnpWVl95TDM1a0dnTUZXZlhpNGFOTnY?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-28T16:54:00+00:00"
-        },
-        {
-          "title": "What's Going On With Alphabet Stock Monday? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSThLcDNqRkIxUFJyNUpxWUp5ZTVaYXVQaXVCS19IZFVyRUNlYWNoSUJrdzk4Z3hPc1hSZEw1a0QtMXo1X1RVUkR4THprb2Jja3FqTWh0WEttTXdkdnFYQ2dJSm5HV2tvUzM3RXhmNHB2bVhZT09DNkl1Z2RKZEVUanNpT2JYTlhueTVXeXAxY2p3ODhuaHc4alNzemFsMlB2Z0p3?oc=5",
-          "source": "TradingView",
-          "published": "2026-12-28T16:54:00+00:00"
-        },
-        {
-          "title": "Alphabet: My Top AI Hyperscaler Bet For 2027 (NASDAQ:GOOG) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQktlVmdRWmRhSUo5TVFDeWRMTGp4a2w4QmRGM0RvQzFSWEhzeEVuTm1UTTVEWmF6S3pYRGlFUDdqclVVclJ5YjB3YWlRajRDaWFuUmM1VE9ueEJxVzk2Y1IxOWd4T3RTVF95RkRha0h0OVA0UDJaUFJDNDRSRS1Qa2lzU3M2NHBORm9HUg?oc=5",
+          "title": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXpIUzJKd3AybTlZSHE3WDlfX19ORXViX3dkdkFnV2RJVkpxdE5Pbm9Xa1Y2QUN6UHpCUGYwdWw0eXctRks3UktVSDh6b1BmaHlsSEdSamQxWXBhTXpsbVJoZll2d1JtY1dJR1d1aVFDSy1ENFhaNUlFd3hxdjBRN0xIa0RMczNKTWpLMnJGMThEbjM0YnBJUk1WOTVsVWpJNUlkM0tIYW5lek1Nek5oellFbGpkUDk2T2c?oc=5",
           "source": "Seeking Alpha",
-          "published": "2026-12-28T14:22:42+00:00"
+          "published": "2026-12-30T05:58:13+00:00"
+        },
+        {
+          "title": "GOOGL: SEC Form 8-K filed by Alphabet Inc. - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM01jYW1iemZiYy1vZy1NZ0dnVG5fMXVDMkdwQlBRM3Z3dDRjOTdTNVJMQzB3THc1Yy0zekVVVWsza2MxRF9JWjFWNklkeFd4bHZJNEc0VHZkMnRRUHlvMzVYTHZmZjA0Y1ZqNVpsUnBua050TndKejlhTUtFalJjeW1nTQ?oc=5",
+          "source": "Quantisnow",
+          "published": "2026-12-29T20:29:49+00:00"
+        },
+        {
+          "title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3hsdnhmbFhpVXBSb09hRlVIc25TTUNKWTRjZ1FiaEdpY0JoZkkwdXVFQ0VtY3V5dmVuQzM3VnhYcHRnM1dod0hUaWM1dG1adjE0dXJpblNNZ1ZHRlp2NHZWT1dDZEo2SlNmWWFIOFJXX1J1UVJJc010TURuY2Q4NDVUSURrRTAteUhnNkgtTVpxNHpkVkVROUF5TFdSRDZsNDJoNmt4Rk10YWNqb1VVNFdkODNrdEo5?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-30T11:45:34+00:00"
+        },
+        {
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K - FinanceFeeds",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1taVBvSXA2VDBoTzBpcmdBSVVOSUx3SXlmSEhJUU92VWdGRjBybW0tMllsRzVNLTdNdUF5TDFBbGVBVmpFMjIwanhXc2o5eHc3ZTU1UXBNX1g2VlNWdWVJMURBWFBwLU80YmtwTm5HT0lnVGQ0ZmhWdjFHcw?oc=5",
+          "source": "FinanceFeeds",
+          "published": "2026-12-30T12:34:47+00:00"
+        },
+        {
+          "title": "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVhOcVVxSlBndTFCSjBCSE01bjNMTzJ4MDNMdDdxcUpRR0pxcFpiWl9KRGdlcDlzaDREYzNrZFJHaENLQTdIa2I5MlpMeE90RmN1NW1ZUms4U2dnVWV3WGdoT2N6OF90N3NGUS1JZDktdVJXUWNaVnI4RXR6WVhuU1BFaEZoMmIxbjFYMDgyQQ?oc=5",
+          "source": "Investor's Business Daily",
+          "published": "2026-12-29T16:37:00+00:00"
+        },
+        {
+          "title": "Why Is Google Stock Down? GOOGL Falls 1.6% on AI Code Theft (Dec 29) - Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3lnbFhEYXg3c3Z2SnZZM0ZrbnY2MlBnOXdMMWF1WXJmNDJFVGtUMVR6WWNaM21xRU01eTBLRGdqUEFzR01SUW9ENDA2V0VMdmJvV3F0TjIzcEtUMEkyd1NDY2R6MUhGUXBWMDg3ZUEzN1g4Q19rT21XQklZT2lxRnNB?oc=5",
+          "source": "Gotrade",
+          "published": "2026-12-30T04:00:00+00:00"
+        },
+        {
+          "title": "Google\u2019s New Gemini Helium AI Model Cuts Coding Costs Up to 30% and Impresses Elon Musk. Here\u2019s What That Means for GOOGL Stock. - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd3FtUUxBV0VEY25vSXltejZKNllieS01cnFITlNQZHZfTkNLdERyU3BLNTlOMjdHY2RFNXpiSXo0Q255aUQ3OVp4MGtyU1ltaEFubmg4RzNIU2lfTWZRWWFtRU1MazlwWVYtSDh4TXJrNGRSNWZrRUptaUdnekNMbHdwMWNfNkRFNURQZWZ1WE5JYTJTTXUwamE1YXNFWFBRUy1Xb1ZZWXdUYzFEMkNGNktDdXRmcE44eWVLVVpDY0xRNTItcEVhSFEyREJCTVBfM2ZDcWt3Nm9CM2lSWHNhakRHR21zbG1Bc1FzX2doN1Z4RlhjbjRQY2tHbw?oc=5",
+          "source": "Barchart.com",
+          "published": "2026-12-29T20:38:51+00:00"
         }
       ]
     },
@@ -285,65 +285,65 @@
       "sector": "EVs, Autonomy & Robotics",
       "prev_close": null,
       "prev_change_pct": null,
-      "stance": "Mixed / Neutral",
-      "sentiment_score": 0,
+      "stance": "Neutral-Positive",
+      "sentiment_score": 20,
       "conviction": "High",
-      "expected_move_bias": "Range-bound / two-way",
-      "summary": "Key previous-day headlines: What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries? - Yahoo Finance | Should You Buy Tesla Stock Before Earnings? - The Motley Fool | Tesla Stock (TSLA) Falls 2.0% as EV Stocks Slide (Dec 28) - Gotrade",
-      "stock_impact_analysis": "Automated headline balance reads Mixed / Neutral (score +0; 1 positive / 1 negative signals). Expect Range-bound / two-way at the open, subject to index futures and pre-market volume.",
+      "expected_move_bias": "+0.3% to +1.5% bias",
+      "summary": "Key previous-day headlines: $10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today - The Motley Fool | Tesla Stock (TSLA) Falls 0.4% for 3rd Straight Session (Dec 29) - Gotrade | Tesla (TSLA) Set for First Annual Delivery Rise in Three Years - GuruFocus",
+      "stock_impact_analysis": "Automated headline balance reads Neutral-Positive (score +20; 3 positive / 2 negative signals). Expect +0.3% to +1.5% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
-        "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries? - Yahoo Finance",
-        "Should You Buy Tesla Stock Before Earnings? - The Motley Fool"
+        "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today - The Motley Fool",
+        "Tesla Stock (TSLA) Falls 0.4% for 3rd Straight Session (Dec 29) - Gotrade"
       ],
       "risks": [],
       "articles": [
         {
-          "title": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNERzUXFVblQ0OFI1ZTNLQzhReDdKMTdReElFc0UwNkFJbUZsMmRidUk2YTdvc3U5dmxoeWxlTERsLVloc3JKX3UxbVJQUXJtSVBIVFlINnFvWm1EYWtabjY5REkyZkoxcDA5X0JJQXdZWWhRNkhvV01laXJTaHJ6cUVYanZHSzdQOXJZa1ExZms?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29T04:22:00+00:00"
-        },
-        {
-          "title": "Should You Buy Tesla Stock Before Earnings? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFhsTTgxVjZXOVB1Q21JMUE1MnBKQ1Q4M25vZXd2NG9MY2hqX3c1TlJUQl9DRFVwOVcyRXVyZDNrNjU4aDQ5cjV0UDljbTVQRGkteHAzU2FTa1c2T2NNcTRkSHppc3dMaEVuQWRLYTJDN2N3c2d3bmJiZUZZMWdodE9mSjdKNTVyN0VfSmNn?oc=5",
+          "title": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEZFUzNKTGtRb25kS00waVB3bEViaVU5amMySUs2NGUyT2dJNjYwVno5Z1Q3NmhfclQzV2lrenB0Q2k4Qmp2el9qRWdZUmNHSUlnSHE2S3o1YWxyS1Z1NDBlWmdZWk43WGhXaFUzNVhMZkJGREdTTy1IRVBTbzZ0U0RXQmFTMGxteGZxNVFfMjJzNzBQTnZJMUdpbktiakI2OXhldEF0a0xzUzdIYmk1VHZUM1otZ29uTXc?oc=5",
           "source": "The Motley Fool",
-          "published": "2026-12-29T01:30:00+00:00"
+          "published": "2026-12-30T12:28:02+00:00"
         },
         {
-          "title": "Tesla Stock (TSLA) Falls 2.0% as EV Stocks Slide (Dec 28) - Gotrade",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zQkUxNFpiTzNtRVdqUG9NS0NpTkNtMUFOSkVLa1VrS0dweGhUakdOUWE1cGdCd0EwRW5vSXZZV28wMHdrQm1oLXMwM2dRdTI1Y0Y2aGlYX2Q2cTkycUhvcnJ3NFJrY0xLSGY4SXA2V2FoRDVvaktSUVU3S3RKakk?oc=5",
+          "title": "Tesla Stock (TSLA) Falls 0.4% for 3rd Straight Session (Dec 29) - Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kcXhjYTBFa2d1T3dJU2czWUJsYXd5azRxbkNCQk4yODkyMWc2VlpXakFNZG11bVZYZHZOUEpKOXM0bWNUbUR0NVBpWkZmYlJweHR5b1BIZ1ozMXBHd0ZvT0NLenIzSFdPN2lHWlZNa0RONlQzMnRCQ3lXNUlVUDg?oc=5",
           "source": "Gotrade",
-          "published": "2026-12-29T03:00:00+00:00"
+          "published": "2026-12-30T04:00:00+00:00"
         },
         {
-          "title": "U.S. judge closes $40M fund linked to Elon Musk's 2018 SEC case (TSLA) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMm1TUUdPOGt6R2dNa2huVllEQUtMOTBhNXlKbThYTmEzWlVfcmluYzFXRnhMekItcjFGdFJFdGFTRk13Y1ZiZGF3ei00V1ZCVldCZ0dBcno3TXRqc285NVFFRlBENlBXMndtVmlIQS1qWnRhRkpXaDM2V0w3dHh2YVNzdXEwMFZuWWlodU05Mi1iTVlRVkRjTnVxbFFJZw?oc=5",
-          "source": "Seeking Alpha",
-          "published": "2026-12-29T07:03:15+00:00"
-        },
-        {
-          "title": "Tesla Sold Its First Cybercab With No Steering Wheel for $29,990 and YouTuber Marques Brownlee May Have to Shave His Head. What It Means for TSLA Stock. - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPLTBLcjRWNVFYUlUyb2Q3VUF5M1FxRTJoLVZwdU9ybzBCTTJ0X1haV2tNems2c0FKOHd5QkxWcEV5NDNFaFdqeDRKTTNVUGNlZnhmVU1RVHNjOFBQMmZsbkR5QWpTYTl4ZkR5cUpYNXJQM2tTMmVIdHhuU0RjYk1RLTgxWV9ueGppZ1FiZVhzd3AzbWgwbndlVmtJMDl0c3U4aUZiQ2ZRWGdzUi1pLUdUTGVld2kxb0Q4NjJPOGM1X3lJcjJReUwxRkVvemxaSUJFVE9ia1g2QTRuODJEbXliUXFQWW94XzZoMUxBN1ZmWmRBb3QtQUVnS2lwQTZERVJiVTEyd0dFbldpYUZlcGNacmN1eDd0NUQzVnR4ejN3?oc=5",
-          "source": "Barchart.com",
-          "published": "2026-12-28T20:23:11+00:00"
-        },
-        {
-          "title": "Tesla (TSLA) Musk Tweet Fund Shut After $41.5M Payout - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWU5xLTB6QWVaY29xUXJkWDQ0dHZ0eGNaUE9HSHJhbjEwUG9DR2FsdEJzWHdGVjBLUzdSb2JZWEluZTkzZ19HWVRYM1VGc1pwYmswXzJRZ0FSS2t0WFk4TDRPOHVrU2pHdkVveFc2UlkzQ1RydF9NcW1vamlwZGdGMGhrcmVmWWozVlZZY0JlX0QwZw?oc=5",
+          "title": "Tesla (TSLA) Set for First Annual Delivery Rise in Three Years - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXd0Tzd4aXRSbDdIaWxITmVqSDVnRU5PWFVGbnFGd3NEbGh5ZHc0T3EzZWVpUjA1M3RScENfbVBQcDVMMWY0ZTZnRHRyY1pPUjFvWEE3VjZxbWFwZmlLOHVfcU1wSDJDWFVGUTJDaHViTEJSNXBsZ3A2bTV4NEVaa1JPVmJ1eEtLbzNMR2lrTWtiNWZ1aHd5TTY0LVQxcWhH?oc=5",
           "source": "GuruFocus",
-          "published": "2026-12-29T08:08:55+00:00"
+          "published": "2026-12-30T12:15:57+00:00"
         },
         {
-          "title": "Wall Street Is Divided on Tesla Stock. Here\u2019s What Could Settle the Debate. - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHBVZ0UtdjRUMUV6YnN3aklIdm13TU5ncFB5TkFHSTBsbTB4QVRVdnNxdEhxRFlVTFlMMkVBMEd3UHhlWmZSRDE4T0lDWEZuQWF4MEZFcGN5TVUtc2NERERlS0RfTlhDRmRGcmYyR0ZuLVNDWVo1TGNYdU1pYVRyUWRSN09tUE1MQV95U3R6MWpmS0dEX3pRS0FJcWJuNXY1SUh0NkMyMmhMeDFhMFk2eUU0SURPWUk?oc=5",
+          "title": "Tesla\u2019s Driver-Assist Is Coming to All 27 EU Countries, But Not Every Tesla Qualifies. What It Means for TSLA Stock. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVmhXVnVHUG5HOGR4Z3NEbTE4OUlEemVENmEzNVRMZFJIMUozRjNheHZiLUlka1FEcmhJZ3AxNHhMdFBDTnltOHZnU04xR0JMV05peFhQTlprejhHcE9QVndrUUlOTTcxcEtCeWZQa3k1U0lWTndJakUzSGREdW9raDl0b1h2eERIbWhXcFVaUlBrcW9xcVpiblV3?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-29T17:00:23+00:00"
+        },
+        {
+          "title": "Tesla Stock Forecast 2027: What Would It Take for TSLA to Reach $500? - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzY4SmwwSXVBNlc2Tm5MeWxOZkNaOXJESEM3UGNycXNLQmtaa0kwVi12NXV0ZXJ5M3pCQ2h2Y0xLd1lRRXZfVERzbUZVeWthek1vanJiUWw1U2tFa1pTVXZkdW9wRUExV2RHVmxsVlNqMG04WHBQc0VRSVVVcTR0aDVpSzlDNWQtMTNOVU1vYS1ULWY4MFlPcF95RWJpREo3T1ppZzVEMA?oc=5",
+          "source": "CryptoRank",
+          "published": "2026-12-30T01:41:23+00:00"
+        },
+        {
+          "title": "Tesla Has Started 3 Years in a Row With a Brutal Drop: Why Bulls Buy the Dip - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTzNUN0E1c1R5bzI1cWRHWjNxdVhOSmxoSzZMMDRJWEg5OGt0THdsdkREMHRwekRKZFBIUzhUQk5VOUVWR0RTd0F0UGpQZFFoaHEtVlB3UktNdGRjbkVfaGxHZ3VjbnpGenFYT2p6eFZDMHFpUzhHZXR0dk4xZXV6YzBiQ2czak9idlBpWmF5cHZ2d2N4eng4Wk9rWDJaRzFYTm1Hbk5Ibm9oUFhyY0t3ejJxTWsxdjJIZWdj?oc=5",
           "source": "24/7 Wall St.",
-          "published": "2026-12-28T18:03:00+00:00"
+          "published": "2026-12-29T17:57:00+00:00"
         },
         {
-          "title": "Tesla Stock (TSLA) Slides as NHTSA Extends Safety Probe into Millions of Electronic Door Handles - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGRwUXhaQVI1NU1sWlBQdE5ULTV2OUhEcm1KWnh4NWRhZU5FejVVTW4yMnpYbTR1ZEVDTGF2aGpJWkFBdTE3MFE4dGVIaVFWZ2I3S0FMM0xDWlNibThUQVhseXpiSFMzNjViMTU3MVIyS2hBWUVxWHNxNnd6SWJscDUxeFR2ZkhyVUt0OU1wTG1uTWJtNkxxc1hvdHNnQjZZUHZxNTFlRGo2SUFSNFFrbV9jX1NuckxleURkZFNjMl92UQ?oc=5",
-          "source": "TipRanks",
-          "published": "2026-12-29T12:34:55+00:00"
+          "title": "What Could Tesla (TSLA) Investors Learn From A 3.7 Million Vehicle Probe? - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZzNmVjlHZWRiQUdBS2Eyby1OMnlWNTJKaUZHcXJkOFctTjdPZHphaC05eE92Y1R1VVI5dDFKNjMyeC0tX1R2N1IwYWpvZl94b0kyc0pmZ0lveUFUVFl0V09PUGxzZzhQWHk2UG1oNmNTZVdBTUJ1eTlQSmpkQUMtSDYtVFd5VEVtZ2Mwdlg0Q0xzdEJGc0Y2RjNSOUxfSndwUnZLSHpmc1dxZ3lhV0l5MHAxVFFwdjZ2WThhWU5oQmNrTF9sY0HSAcsBQVVfeXFMTXlqSWtoWWo2eUxHS2N6WnVQUE92eWs2c3dJbG1QdDMwdU16eXI0WEIzdF94Y3lkbnRVY2FZX1g3MGhMRlhmNHJZbG5yQ0hzWE1abDZDVG1BckNBNkgzOHV1dHJQVXllc18yZnN6U1lWRG40UEp3QlIxRGpWRExpQ1NNTDJ6bWs5M0JnM2FaX3lyRXhSa0s3Z1lUYWNYdEtxQVoxMTdUWW9EN1hiRWlNUGV3dUZzU3R4VGZvMUNvQnB0R2NtZkpGckpYcWM?oc=5",
+          "source": "Simply Wall St",
+          "published": "2026-12-30T11:08:30+00:00"
+        },
+        {
+          "title": "\u2018Hate Elon Musk\u2019: Longtime Tesla Bear Turned Bullish on EV Giant, but Continues to Dislike TSLA CEO, Call - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNb05wQThVOVk0U2pueUlHTjFuQTN3V1VDaHZpc0lMNzVSeUtQek40c0JGdTY0UE5QOC1MeU9GbWJFTENlVWNQZk9CN2x3RE5oQjdSTGNOekFBanpaTFJwV19QdXRzVEpXX2JDeTFNNGFWMU1CQUJVYV9Pc0V6emhSMEY3S3NYVFZDWmEyb29LRUJVWUZwWkM0ZkEzTFhDVWZNdUx5Q0dTdlZTNEw4bmRfTGRvLVd3YUE0N2toYXVNZGJkdTNmLWtPa296SU1heHVyS3pNaUpWVmRLMDA4X2tEbWhfeFl6N1Q5a1lqU1FNVEJxS2hHSTRkM19FWHJwRFUxOVZBWkdTelExYUozdG1TZWhB?oc=5",
+          "source": "Benzinga",
+          "published": "2026-12-30T10:20:36+00:00"
         }
       ]
     },
@@ -359,37 +359,61 @@
       "sentiment_score": 100,
       "conviction": "High",
       "expected_move_bias": "+1.0% to +3.0% bias",
-      "summary": "Key previous-day headlines: 'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St. | SpaceX (SPCX) Jefferies Raises Target on AI and Starlink Growth - The Globe and Mail | Elon Musk Says SpaceX Starship Could Soon Outlaunch The World In A Day: Analyst Calls Cost Cuts Key To Unlocking Space Economy Scale - Yahoo Finance",
+      "summary": "Key previous-day headlines: SpaceX Now Makes More From AI Than From Rockets and Starlink Combined - 24/7 Wall St. | Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History - Yahoo! Finance Canada | SpaceX (SPCX) Stock Forecast & Price Prediction for 2026, 2027, 2028\u20132030, 2040 and Beyond - LiteFinance",
       "stock_impact_analysis": "Automated headline balance reads Bullish (score +100; 2 positive / 0 negative signals). Expect +1.0% to +3.0% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
-        "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St.",
-        "SpaceX (SPCX) Jefferies Raises Target on AI and Starlink Growth - The Globe and Mail"
+        "SpaceX Now Makes More From AI Than From Rockets and Starlink Combined - 24/7 Wall St.",
+        "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History - Yahoo! Finance Canada"
       ],
       "risks": [],
       "articles": [
         {
-          "title": "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSW1zakN6MFFRTXljRTZrV2tpdmxWVkhWZVlDM2tvRGRsVXFzUEpiMWZfVkRHNGF6VXpTakJ1YjNnTktEaFJ0dmRmYzZCR0JkVmlWSVRKdWxxekpSdzk4SUVwSk43QXBReHFVS3hVWV85TzRMank3d0J1VjlMNjl6MlM3Uk1CUGl2eWNQd2poTTRsV0FUYjRmTDZYakpqVHZ6TFpnbjhWbVlNc253UXF6MGJIWXh0b0dIQTkwb2R4c3psa0ZJUUJ3b2Y0UUlEYVpvcGhZSmJFbmU3Q1RRVy0wSTZab29XUXhla09jbTh3Y0pzT2RzdU1aX2M5VzhTdw?oc=5",
+          "title": "SpaceX Now Makes More From AI Than From Rockets and Starlink Combined - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMEhpNlFaWkVoQmx4cXNWcmd2ZXh1OEE2a292Y1ZlcjFXbzBuYWtsbVFRZlltaUVGUjZCM1NLbUtxWEFQRDJNZ3hGNXVNVWtDNWRPV3ZtVVBvWnE3RHUzZ01RUXFoQ1lMdnlJNGhqai1kLVBEeV91dmVlemxrWE9BdGtaemdueTJVaWNFVVlteDQtOVlzX3F1RUp2R0lQVk9wVFlFMlhZczQ1NE8xdFpsaFJpQQ?oc=5",
           "source": "24/7 Wall St.",
-          "published": "2026-12-28T17:51:00+00:00"
+          "published": "2026-12-30T13:07:00+00:00"
         },
         {
-          "title": "SpaceX (SPCX) Jefferies Raises Target on AI and Starlink Growth - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbWU4ZGVhSjhUYlZrd2Q5SHU4cmZaWFo2c1E4bHg3NmVyMVQxZWo2eDl2aHpITlFYX3hPVTJOSXlkcG1OUl83Qk9GR2Frbjd5MndNRUdja0xYcUljd0pGYk56ZERuelhNN1lNcUI4WHBXSjR4WFBLR3lhNTNlMHlPUl85bE9oNnRuOUFKUVRma2t2bEtveVlDbDNCZzFQSDBhTUxMTkZ5SUxtZDRFamduUmxfTkpoNXd0andQbEZNNGh2bGZ6Zmw3Q0NpTGRRZkUxLXZGYzJQSWphSXNhZWg4?oc=5",
+          "title": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRHFBcDFldmxyZHp2LTB2Z0hUM0R6Y0l2akcyU1NjVXN2YW9wYVVTRFUtdnRIM1JTd1llcDVKcFhobkowNUZxNVlYSE1NZ2Z6OUE?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "2026-12-30T11:48:33+00:00"
+        },
+        {
+          "title": "SpaceX (SPCX) Stock Forecast & Price Prediction for 2026, 2027, 2028\u20132030, 2040 and Beyond - LiteFinance",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW96R2JyWUNHYzhBdzliclNjV1Nub2NpWWUzWFMxR1hkbE9vRWc2ekU1LTFELTQyS2FxSjBUeUFnVXRKLVRaUWZpUHBES012WXpfTmkxYTQ4VEhBaUcxV29IYzBnWllOMFg0N2xCSkM5VzdudDBNT2pLeXFST2tsSVFXTDlsRndG?oc=5",
+          "source": "LiteFinance",
+          "published": "2026-12-30T11:26:43+00:00"
+        },
+        {
+          "title": "Jim Cramer\u2019s Trust Bought SpaceX This Week, Calling It \u2018Small but to Build.\u2019 The Stock Has Gained 15% in a Month After Starship\u2019s First Full Catch - AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40bUpyZE1FTmM2SFQ2dGwxRURGT3k3dnBZMWY1OEJvdDB0di1zWFNyQ0gxbXFRNkpCdmd1Qk1mRDBDSks1LWVoRWQtVG9SYl9QZTE5a3BSVGVscG13VXJnY0MtVWJSUVlUNURCNVpjcDRUT2QtendjTUl5YUNHdms?oc=5",
+          "source": "AOL.com",
+          "published": "2026-12-29T14:51:36+00:00"
+        },
+        {
+          "title": "How Is the First Complete Starship Catch Keeping SpaceX (NASDAQ:SPCX) in Focus? - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVl1RTVrUUNTZ3ZaODg1cWg3b1dsa1IxU2JBc2M4WnFkc0lsbnY4SG5Ocm1jNEk2RjVQQVpUZ1BVU1VtMlJzRW91eG8zdWx3YUxvMndrZElaaU4yVkZOakQ0cDR2M3BKZ0ZpODFUZUNVaE5sRlc2bVNUY1g5Sl8xOF9GTkU5MzQ0T2xqS2g5eVIxaFFabW45a2lQcVFheUJQbktQWHMyakZNdURqVlphMw?oc=5",
+          "source": "kalkine.ca",
+          "published": "2026-12-29T17:43:00+00:00"
+        },
+        {
+          "title": "SpaceX Just Made History. The Stock Will Do This in 2027, According to Wall Street. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTnBZYk1tQ21ldlYwZ0V6N1Z6enZCdkxuMUw0M3A4bEdnajRTTWw1eWdlOFllMldaTWp1bExBUnM0S09ScF90SWpGY1h0TGJycEVKa2NVX0FpMGtTRFhScUNMRGJvREFrR2V4NnIxV0VZMkJYZm1ZVmFSOVhEVU9GNmpreVM0cC01OXptTXk0T3RXV1M0UERMa3hJa1NhdGlSRGVxeTJWTThHaHZUOUw1VkNPeFFVR0ozNWxtazNTX2MzVTdPWW1YRUVIQUZMNzNYODIzaXVWNVNMeEFsWDJXSm5BSFBWV19vWFFqTFZvZFJXV1U4MlZDb0FMcw?oc=5",
           "source": "The Globe and Mail",
-          "published": "2026-12-29T02:21:13+00:00"
+          "published": "2026-12-30T10:18:54+00:00"
         },
         {
-          "title": "Elon Musk Says SpaceX Starship Could Soon Outlaunch The World In A Day: Analyst Calls Cost Cuts Key To Unlocking Space Economy Scale - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEdndFpBN3JoOHRLZWdsZVEtTHJhcnZGV2FjSVBFVXA0eldTaG9hQWZmMEhjMnV4RjBCODBwaEFWWFV4T21JaE4tWk5rQnlxYThUVkxDNWdKZVVZa0VQUjRfM2ZQWDNadmdNN2gwTlFIbFIwcS11TVFicjZFd2ZVRlFRNk9SUVZmOFY0NXI0MEswMWlEWWVWWjJ4TQ?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-28T21:37:00+00:00"
+          "title": "Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FdjlSV3JDNDQyZmFXMkxBdjZ5WW8yY25sa09pb3lpeXAzVGxwcHdMSWpjZzJQRkpMUjY0NmdKWVBjYjBfZU01enNaRmI3ZG5PNlE?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "2026-12-30T09:39:25+00:00"
         },
         {
-          "title": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmtTd0t0RE02S0MwaFNVS1dqeE1uRi1FRHlGUGNSekVTRkVEQkZOM0dHVTl1THA3RzJQekVXY0I2cjJ0WldVdzBiWUI1TUNKMnFpMDh2elhXUEhnMWo3M09qRHl2bmFxYlQ5akdUdkxzUVM0dlM0OVZvTi1iNWdGY0tscXBOTk9BbHNmSTM4MktyR1Y0OWpINVpnLVEwaU5Ba01hOUhPM2ZMM0FC?oc=5",
-          "source": "TradingView",
-          "published": "2026-12-28T17:35:00+00:00"
+          "title": "Starlink, Explained: The Engine Behind SpaceX Stock - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0VXSjRwZ0NYT0ZXal84Q0hfb1UxZFhDeXFhdWdibG1NZjdTMUpiSlQ2SGVrTTRHNUJjR3NGTTU1NlI5dFFDNHc2cGpxLUhidGIzMk5YRzJjUkgtaUNDeE41anNCM1FhM2NPOFJMUmJucldlYVRuZUZBOERXWmlwN3kwdDdGblNCM0JBOGFDcm8weU1jX3c2QllUQVJaQTI4SG5UVExOYTRsSlRkSV9MRHl1NlpoMkMwLU9VMVNLa1FnTU5vdFAxV1AwQ1FnNEU?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-30T07:52:30+00:00"
         }
       ]
     },
@@ -402,64 +426,64 @@
       "prev_close": null,
       "prev_change_pct": null,
       "stance": "Bearish",
-      "sentiment_score": -67,
+      "sentiment_score": -100,
       "conviction": "High",
       "expected_move_bias": "-1.0% to -3.0% bias",
-      "summary": "Key previous-day headlines: Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It. - The Motley Fool | Why Is Meta Stock Down? Shares Fall 1.1% as Big Tech Slips (Dec 28) - Gotrade | META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it? - Nasdaq",
-      "stock_impact_analysis": "Automated headline balance reads Bearish (score -67; 1 positive / 5 negative signals). Expect -1.0% to -3.0% bias at the open, subject to index futures and pre-market volume.",
+      "summary": "Key previous-day headlines: Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia - Yahoo Finance | Meta Platforms: 'All Your iPhone Are Belong To Us' (NASDAQ:META) - Seeking Alpha | Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow? - The Motley Fool",
+      "stock_impact_analysis": "Automated headline balance reads Bearish (score -100; 0 positive / 1 negative signals). Expect -1.0% to -3.0% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
-        "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It. - The Motley Fool",
-        "Why Is Meta Stock Down? Shares Fall 1.1% as Big Tech Slips (Dec 28) - Gotrade"
+        "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia - Yahoo Finance",
+        "Meta Platforms: 'All Your iPhone Are Belong To Us' (NASDAQ:META) - Seeking Alpha"
       ],
       "risks": [],
       "articles": [
         {
-          "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It. - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdjdaMWVGeU5sMnY4NE5WRGlXX2dwNTVyUVZxak82d1B2VnFha0RzT3pIcjVCMUxjdDUyOTExNXBlbkNNdnVoRTJZbFlKQjlMVkhWVXZtQ3ZJdGRwMGVsdHBEenlTUjRPYnJSNi1jTDhLOEZiTHR5SzRlbEhqd3Ita2RkYVBRT2gxQmI5ZXpEV2hib0xTUXJ5SFVzTUVNWU4zdHpSZGhsMU5NcmNpdW5vN2xjUXE0cl95VkFiVk9PYkpRMkFSanpxUUdpT1VKMXgz?oc=5",
+          "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkRuVTNEWU1VMGQxblBCcE5LblQ4eU9mVk02M0pPWkdLTDYzMGFYbGdkZEFKdy1RaE5YVFFsOWRmTGxfNTFaZGtHcnIwa0JrN3d6c1Q4OUNvRzJLVlpLTEt5elNaM18xOHZoOVdrM2pPLVVQRGNlalctdEN3ek1RenI4QTZ6OUVzTXBETEpaQlJtelNaUG1jTDMteUU?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-30T03:08:00+00:00"
+        },
+        {
+          "title": "Meta Platforms: 'All Your iPhone Are Belong To Us' (NASDAQ:META) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWx6X1VoQ3Z2SXQ0YkdNbmxkWnpzQjZxQm9SYVNFZ1dONkp1cU9NaGhRb1lva1JyR0I1dXNPOHhRNDF6OUVRc0trRnozbFZjUmRCSER2emZuY2R5Y3pkVll6bTltSmU0TFRsbHNtME56eV9qSUdRWGlTYVJMYTFtank2bzZoTXZGcWxZRm5Va0l4Zw?oc=5",
+          "source": "Seeking Alpha",
+          "published": "2026-12-29T15:15:30+00:00"
+        },
+        {
+          "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjBHa2tVaGVIWV9JWmJHYnRMTEQ5VnJBbS00SGx3bTJRRUl3R21XT2dKdFVoY3RKdF80eDFONnJVQVhORjRtZ3BQZDViZHdHRFZWZmhOcTNqYXozZy1KTXpkU3NvZmh5YU1URFIyZlV2Z2xHZUc4Q3NOLXEwRGNZQk4xSU5IeC1TQVc1YjlEMzZCNzZVMUtVdndhSUl1MnlyeFlfQmJFQThOTnJTLUhDWE1sb1JNSDQ4SXZPZjVNZHBFWGdRNlB3aG9pWTlCZ0Nl?oc=5",
           "source": "The Motley Fool",
-          "published": "2026-12-28T20:19:02+00:00"
+          "published": "2026-12-29T19:36:51+00:00"
         },
         {
-          "title": "Why Is Meta Stock Down? Shares Fall 1.1% as Big Tech Slips (Dec 28) - Gotrade",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iU1lnRXRCNmtxWkVkTW13VnlHLVV4S1RsMWFzZTR5anNiTGUtek1PeC1kdEh3bnl2OS1KV2xzU29uOHJtcWVteE83OVJWMlV3RVAzMk5qZUdYSE1WMzRMekhqa3NKOUN4ZUcxMmhwdDlyMmtEUUJ3Tng0Rk5XQQ?oc=5",
-          "source": "Gotrade",
-          "published": "2026-12-29T03:15:00+00:00"
-        },
-        {
-          "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it? - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTjBTaHFQdl9aWS12TzVRQjFoaTYzb3QtV2VVZGJVY2ZqS3cyeGh6OXRRNmRwNmpsSmN5T2Y4eC10VjlEUGlFR3E2NWdPYndjZVp0TjNZNER0VHVMZHpRdmZKRTBuSmx1M3RrbXFtWWNTWlFmVFVDdmFiYWlIWk1pVTVkMXd0TGJJa1VhSVpzTTQxcF9tWWR6WERyMA?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-28T16:39:00+00:00"
-        },
-        {
-          "title": "Why Is Meta Stock Falling Today? Tech Weakness Weighs On Shares - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2lNSnNvdHNocGY3ZXRLWFRPRVFzRmtLakZiVS1zZWlzeU1aZTE1RWdCRjQ5TlBoM1praURQVGdsbXhheG9fOVgwZmx3Zkl0Q0ZPV1paNl9qS3R6ZGRvcW5FekJFam05LVMweFVkYkxiMnAtY3d4YlhfN0J5eUJZUjVWZHZQR0laTXVtVmNqdnpTaFRoUjRKRkJQbVpvbnpmS1J0QWhaTEJESGp5NVc2bUhTbl9kT2xLaGFQeWQyNTU?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-28T18:20:16+00:00"
-        },
-        {
-          "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5",
-          "source": "Livemint",
-          "published": "2026-12-29T10:37:13+00:00"
-        },
-        {
-          "title": "META Stock Is Set For Its Best Month In Over 13 Years \u2014 It\u2019s Inches Away From $2 Trillion Market Cap - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYktranBpcVZaN256UWJmVUZkUlEycUNFTFNuRnFCVFJueWZIclV3bFJvSVpwNTljeGVIWTRDSTJjamxCM3NaeDZXZHo3ZndZMnNfb0tnU0czS21aTEQwaEI0OWVrRUFoNHJ0aFhMQjdpVVJYYW00cjFuQWhlMFdPdnVMdlkzWXAyTHRQUzA1cXBBMm5WRHVhMWc3aUR3RmE5aXlCYjZMQlpVN1lzOXRCbGVDLUZOaHRFU0J6VHFXU2hxb0tVd0JCQno2bGctSy1DcXlCUW80RXAzeUxicGdhekw5WWh4Rzd4VmtMdGlwbl9HaDA?oc=5",
-          "source": "Stocktwits",
-          "published": "2026-12-28T23:48:02+00:00"
-        },
-        {
-          "title": "Is Meta Platforms (META) a Bargain After 1.1% Drop? - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1N2Rkx4dy14eDJTb0hVS1Q3My0yUjk0aFBsRlp4REItWkp5SVBCQTdqS1p2eHdXN2hDUEZ0SzRLYU5TR1VRLURaOEYzSWlid29ZWUdhZFFfNzZyQV9fVUdSQkxLaDBZRWVqYXBXOXlhQ25ycVBneWhYVmVGdUtCUV9ieG5WSXZWQzd6ZWp3?oc=5",
+          "title": "ETFs Are Net Sellers of Meta Platforms (META) on Dec. 28 - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVFpTXZibnJSUlRJd21iUlhIaldOU2YzS2dnNnNBeUpJRGlodXZxb1d2R191YUViOVhPQnNOVndEOUFSaVk3Q2JsY1c4V09xZ3JMU096bjdsdWxEakVCeG56MWhiMW5wNWQ4TGZsUkVQYmhCWjBnYTVCSjNGWGlwbUE1Nzd3Tk1PUVRCVkhaREx1dWVBaEd3?oc=5",
           "source": "GuruFocus",
-          "published": "2026-12-29T00:30:28+00:00"
+          "published": "2026-12-30T11:27:53+00:00"
         },
         {
-          "title": "The First \u201cMillion-Dollar Journeyman Electrician\u201d Could Arrive by 2029, per SemiAnalysis. That\u2019s Why Meta and Amazon Are Building Modular - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTjhFd2I2RkZqTjRTX0tlWkdrRXdmNHlQcnhfa2ZSbjNXTk0xY2JlMGlRdTVjVWpQTFNkSEtkZG5ybmVNZHg5MXREalVQdzdpaVo2ZjhMZ2RfSWY2bUdadnJYd051ekE3eXowc2xoMVF0cUVsYllPMkJpTEUwcHJFeGlidE5MWFAwampHZ0dhRjdOSmZTWTc4YmFiS0oyVEhVb3dPRUVLTm04ckh2bGJVaElKZVZUbl8zYUVCd2R3VzBkbF80a3lLYVBVX3B0c3JVUXdzc0tROTlqUGxUeEtkSnU0ZGZ6b3M1QTI5VXJwVmU?oc=5",
-          "source": "TIKR.com",
-          "published": "2026-12-29T10:50:26+00:00"
+          "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORm1tTFJFNlFLSTZUc2tNWFZLTEFZd0tNZE9TVmZlLUFNMUVOeGpWZERHbEJnaE5BUjNuOWZ0YnNkMzBocFowMDhWV0RQeXJ3SFlVUHlYZ19XSEhNZ3JaTjlTcDh1aFdXczlueUVMYTVyYWJwbmtDNmp1Vml4LWVEVEZFSk16dDkyS1FmRldUY1VjWjJqSDljVTdBNUZNSVpxa3JPcjJ1Y0VaWjFkU1pqSjFVc0ZZQ0xEdk9aWWxtN25WNWc?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-29T20:06:16+00:00"
+        },
+        {
+          "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWRDSWNHNlhEdF9Fb042MUlfcHM4QUVyS2xOaFc0aVpHWnYtRkQ4cjM3ai11eEVUSHVNN0tTWlZjakN0Q0F0NElmeV92M215ZTY5eTl0VFNjNmpfNVFFQlo5NFpxQ0VtTTFSOWw3eV9GTHZIOWxlNUU5b05OdnlEM0xmaHlKS2NMdzluRjFxS0VyS3FvMjVDNktQaVpCWGdjRTF3?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-29T21:45:04+00:00"
+        },
+        {
+          "title": "Meta's Alexandr Wang apologizes after leaked remarks say AI will surpass humans at business - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHBoRFZ3TU9vNzhpTml1OHhaRUY0YjVYSHkxSFlvd25iMHhoc3liZTRQdml6Q01WcTBDTVptWUZPWEFESWJVTlNGeVVPakZWQ3MxUDYwMlpJY2FQbVRjVnRzMjdLdVF6dG5waXRoLVRsNU5NcFBZazJMRkVhTjM1WDI1ek5iQTdQSmVtSHFteS1wb2x2V28zTlh1WjQ0TzFaYy1aRFl2NXlLOVpucUd3UmdWMHN6TkZqbWZJU2ZpbmNKUVhXUVN3?oc=5",
+          "source": "Seeking Alpha",
+          "published": "2026-12-30T06:36:33+00:00"
+        },
+        {
+          "title": "Meta\u2019s 2026 Legal Bill Could Reach $45.8 Billion - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa19CU3hGbDBSQ2d1Ql91QkVUa2tVVlE4NDJENVJFdmhxZEJtUGlBRWJBQVNsM2o4eHQ2NEhHcFBOaE9USDBWamNnLXFQX1pVWUdMRG5NeVd3NnhKN3Q2dU5GMlVFUzdKcE93eGozYmpLOWhyX0lmUW1FeGpzVUNxTVlzTHhNVVFsZDNCclZ5bHRxMlNW?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-29T14:07:00+00:00"
         }
       ]
     },
@@ -471,65 +495,65 @@
       "sector": "Cloud (AWS) & Logistics",
       "prev_close": null,
       "prev_change_pct": null,
-      "stance": "Neutral-Positive",
-      "sentiment_score": 20,
+      "stance": "Bullish",
+      "sentiment_score": 100,
       "conviction": "High",
-      "expected_move_bias": "+0.3% to +1.5% bias",
-      "summary": "Key previous-day headlines: Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027 - Yahoo Finance | Why Is Amazon Stock Down? AMZN Falls 0.1% to $274.04 (Dec 28) - Gotrade | Amazon Shares at $274.34 Stay Above All Key Moving Averages as AWS AI Push Faces Overbought Signals - BigGo Finance",
-      "stock_impact_analysis": "Automated headline balance reads Neutral-Positive (score +20; 3 positive / 2 negative signals). Expect +0.3% to +1.5% bias at the open, subject to index futures and pre-market volume.",
+      "expected_move_bias": "+1.0% to +3.0% bias",
+      "summary": "Key previous-day headlines: Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks - Yahoo Finance | Amazon Just Locked Up 20 Years of Nuclear Power. Here's the Stock to Research Before Investing More in AMZN - 24/7 Wall St. | Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It? - TradingView",
+      "stock_impact_analysis": "Automated headline balance reads Bullish (score +100; 2 positive / 0 negative signals). Expect +1.0% to +3.0% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
-        "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027 - Yahoo Finance",
-        "Why Is Amazon Stock Down? AMZN Falls 0.1% to $274.04 (Dec 28) - Gotrade"
+        "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks - Yahoo Finance",
+        "Amazon Just Locked Up 20 Years of Nuclear Power. Here's the Stock to Research Before Investing More in AMZN - 24/7 Wall St."
       ],
       "risks": [],
       "articles": [
         {
-          "title": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmtwYzZ4YjZOMUJfaC1XM2twNHhaMEZfWEFxQVVaMFBwd1BjcTlRdXhDY0pxYlpDUFVNVlBkb3haQmFYb3VqS29Tb21nMnlyZXQxSDA3aW9EX0g5RHNYZ2pLTEdvVExZLXhmekxSQkVaaHdxSWwxSm9fdkEtOVJBdjA1N3NqU3I3SG1CRWpxQkhoRzdG?oc=5",
+          "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0bGZKdG1TVXhPeGMyd2E3WGZlR1JFbmVuLVhiNkdtSDFtRVpneXdkRGMwVDYwSFE0U0NES3UtTzdkM2tGM3FpS1R4blFBMnVtaXhxUUsyZ0pZU0ROaEpKTk5KZU1MRjhvVFdPVW1hNmt4a0oyRjhVS1A0RVJ5N2tOZXRmcm5vZlM1dlhmMW8zZ0I3MnY1Wjk2cFAwLWkwYnZj?oc=5",
           "source": "Yahoo Finance",
-          "published": "2026-12-29T09:16:02+00:00"
+          "published": "2026-12-30T11:17:33+00:00"
         },
         {
-          "title": "Why Is Amazon Stock Down? AMZN Falls 0.1% to $274.04 (Dec 28) - Gotrade",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzBoMTVDeWZBeC04T2tYZng2OWFkVS1FWVd1OVQtanA1Uy1sUXUyMjVXOVhuQkFTVU5WT2JkWjNCWVpkdXNRY1RuT2w5bnk5Qm81RlpqQ01tYkJoSktDTnBudXhLVG1KdWJqeFdMamIxOEszUkVzbXpXTjVhQ1JNag?oc=5",
-          "source": "Gotrade",
-          "published": "2026-12-29T03:00:00+00:00"
-        },
-        {
-          "title": "Amazon Shares at $274.34 Stay Above All Key Moving Averages as AWS AI Push Faces Overbought Signals - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0taE1KUFN0X0h1NTlUakk1RmZSY2hXbHVmQlZycWpqM2FJQzZ3MjRxN3NPWnRiSTcyUC1nU19peFB2U1ItN3QyOGszWjFpR1JjQ0hXb281NG92MGQ0UkN3b1pnUno3QmRkNGVCSHpoMmw5X2xPd2c?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-29T08:55:00+00:00"
-        },
-        {
-          "title": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000 - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdU0wU281dnBER2FRczlsTDdqNlJDM0dGMDVWRGNqR1M0UXRCUUpXcGM1R3hrdld1NVNTM0F6dDNxWXIxR1kyLUlJdkxGWUF3QWI2bms2dlBxOFJ2TUFCRGkzLTZKYUEtM253ZzhTeHhFNmRKYnhtMTFmZDJJa3FyQnRNQUI2dlBleGFSNGJGc19iQ2YyUnhnWkliSFJFbFM2aG5jNnVtOHFWQlBubVFVc3dyVEt4ZGVfWF9ZcVNQZ2toOWxON2x1TWxBRERhZFBk?oc=5",
+          "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here's the Stock to Research Before Investing More in AMZN - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWWNxZF9iNmlNdE5NMkY4YXA4MGtQLVZPdXNMcU9PYTQxWjhwaFpCdkk1elRuTWdZTGI4ajhiWk1NYUN0Z3BFeWhMNjNFLXNsbWdXQWpSWFVRaGF3YnExLWpndF9mVGRiQ0MxNkxHQnlyREF6YmNESkFmQTZjS080ZTJCYTVSMlpJNDBScDhIdHRTUjItSHVKSXcza2lxRHNzR0dLSWEyOUthbGZFSzVRbGp5SnhjSFU3ZEpNNDF6TXhnTVNwY2tSNkFwRnNRQ2drZV9oQlByY0I0YzBYVWh2NHl0dw?oc=5",
           "source": "24/7 Wall St.",
-          "published": "2026-12-28T14:32:00+00:00"
+          "published": "2026-12-30T12:33:00+00:00"
         },
         {
-          "title": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000 - AOL.ca",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HTlM4NWhDVjdlU3JsNFRrQXdUQV9scXIyNFp2UGlrei1lZGgxWWlVcXRwcVFiWDlNTTVhVXNPa3NEQ3ltcHNYWTI5emhDZWYzNFNGWU9pOUNXN0JSQ0VUMjBYOVplWkY5U2Y2TERSSVR5alV0SFBZ?oc=5",
-          "source": "AOL.ca",
-          "published": "2026-12-28T14:32:07+00:00"
+          "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGhaT0dVXzJpVTdXcElYZ0lLZzJmcFAtYjBBWWRpWEZMaVhBMnp3alVqQTI0dnBMR3pUY1ZQZ2R3NGItRk9NVFVFbFFUZ2Y0NTc4R08wNG9YRFowaTB1SE1yZndRVnBOZVljc1Y5R2hQOVQ2LVdRUy0xeUtZU2E4aEthZ2Fmb0RKcWZZcE1ITmVTc3JlQ0RmYkthU1VYVmtVZUZqLTdkc2xuMWFhbHBVeW1ibTR5RHJtZmtMZVBwTQ?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-30T11:28:59+00:00"
         },
         {
-          "title": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027? - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1g5bzk0UkoyWWJGYndjQnJiSnpKNDFtaUU3TTBRY2k1X3pCOXdvMEdsZFFNR0l1bGtnQnBYeV9aQmlMclkxUElIRlAzN1B0MmNmYTNvalVGd1p4UlF2ZDFpaGVIaTFxRGhMcGxCbjd2VG5tXzQ5dkNzWlJYSjl4MXVhNlI2d1QtMVNCY29iOEZDZ0d5R0I1bUpHcmZMal9uQkM4OFJWV2R2QWc?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-29T11:06:00+00:00"
+          "title": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3IweENTN3k0SlZJbFU4anFoXy15cEkzeFZIdFBaRGo5cXQ4MVFZeDNiSklFV2dUSEdibl9ISEZPRE9RejNEazdLaEM1ZUpWRlZubVNZSDZ0dEVnS3JWMHFnd2lOMXBXalJLS1dFZVpVLVM0Nm15YmR2ZWpoR251WFRTcDJ6OUZwZVJ4bGFJa1ExcVBOcWExODVn?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-29T20:53:00+00:00"
         },
         {
-          "title": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who\u2019s Actually Paying for AI - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVS1TQWltb2ZpR2VYclZQUVkzcW5oWWROc2g0bDNRRDRBalU5ODJvbFFwM1d5MG9BcFd3TDdaa3RDdXhlVVZtQjZTQm1acm5FTzV3VWlMbGtuc1ZaTTlVbXJHamRZeEU2QUlaRjJUMXdiSTFVM2xaUjlJaDdnVm0tcmxpLXR4b1VSUC1zRXVjWG5yNGpnY3NObE5YUzh6TFhzNjhJVHNzWmM3cFhuTHhHemFpYXZ1VkN6TDM1bmxzS1F3NXQ2M3gzSVFlbi1CTWlnT2ZHUThHSlNhRFA5RzZsbjRYSmRRRWFGZk5lU0VTODhPTWxURDRad2FtY08wRjV3b3pDSzNQNA?oc=5",
-          "source": "The Globe and Mail",
-          "published": "2026-12-28T14:23:54+00:00"
+          "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakxKblkzOE5sT2RwV0l5WUVXTEdYZUx6MTRwVW1ocjFnczYzbjg5Zlk5SmZTSC1oallWMnFkbDNhRk5kUnY5VUxUME1DMUN4NjVESy16MHpyUndvSEdOVmx4ZTd1QTZWWlA0bmpad2hwdHpDVkJCMzVTSzdubGlZOVA1UWxQWjBOTkxPQ0dmQVlBMlRacjV5bndzanZ2XzltcWJ1VGF2YzNoekZUUVZHSVpSTXZNMmplbVVyR3lqZFRsb3VJLVAwYVhmdw?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-30T11:17:00+00:00"
         },
         {
-          "title": "Amazon: Wall Street Wants Spending Cuts-I Don't (NASDAQ:AMZN) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1hrUVFjbFpCT3pYaFNDTnZmYjZpS0hSOWk2aE5VbWY5RFI0emlDSVpaSGhiMTFHSXV1akZZal96Y3kzNi1jN2xtMzc4N0d1WmN1ZUcyXzNPZVRfTnZPRDk3RjdvamJEcW9Ic0xlelhLYlQxajloanJLZWM3NWZROXNjUUFGRDFtWVlhVkdxQQ?oc=5",
-          "source": "Seeking Alpha",
-          "published": "2026-12-29T13:13:43+00:00"
+          "title": "Amazon (AMZN) vs. Shopify (SHOP): Which e-Commerce Stock Is the Better Buy for 2027, According to Analysts? - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTlBCX3JWbmZPQnpFMFRGX1ZPYndMY0k5ZmhpZmF0WFNiekhZb0FBNlVVRFVVcDM0ZkxLMTZ6Z0xCdGdjNTBjWnlOOG1LaEhlUTFlcDFjdVNwMEIycE5nVTRELXNBMVBQekxNd3dQaHJKbkx4azJrQjVDWGhYNHhyMS1Ub05vR09hNDRGMC14T2FfT3RmanVvNmhjc1VlZmRFMnN3N2RPYUNkMW9qMm1rVFBXTVZ2WHF0ejQtSGV1MXkyYmlkUGlvODBGT1YtZkNwbUJr?oc=5",
+          "source": "TipRanks",
+          "published": "2026-12-30T06:31:35+00:00"
+        },
+        {
+          "title": "Amazon Booked $62.9 Billion in Private-Stake Gains. How Is the Business Doing? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWM4SHgzSFVDLXlkS1pUMERhdGNqa3diTDJQX3gteDFuZFA4TThuNWhBdUtyMzNhMXQ3SzYwUHl3b0hwbUdLTGtINlVCbmFQQWJmY1loYmpoa2R0cWxaOXdGWnI3Y3lyeU9sbEdpNUxQMFJjcGd6ZWRiak54U3dRcGpyUTNzMnlQV1J5OU1QMl8tWVl3NG81el9ZYzByMS04VVI2NDhYMG13SmZLX09wM0JuZm4yWUU2TS1ycnZTaHVWMEZxNFkzejQtdWxZdGZa?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-30T11:46:51+00:00"
+        },
+        {
+          "title": "Amazon (AMZN) Grapples With NLRB Union Case And 12 Reactor Nuclear Power Bet - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcWNSMjJydnlYQUIxTnhCYk90Y3djY1lyQ3FpellicG5UTjdzaGdhemE4TnVidlp1WGlaem1yazIzZ2RlNUdLMVlvWllpTEJ4M1BOWjI1czNGcG91TXB4dDNGc2VPSlIxWUpGTnNPcXpHM1g1c1NsSlprSUluNUJYTWplRGpHRzNKc1BZeVVrQVVkcHZrQXByRUo4ZWUzWWZrQ0w0UlRxR0NiSU00STQyX3dLNmtqVGNiRnFkUkFYZXlpUmZZ0gHKAUFVX3lxTE5BZUtaTFpLRGotNVBGNDlPdHFlMWhSeEp1eFpISjJRSXozdWo5cmlycFN0VloyblJWLVdManFiY1Q0UUNrX3drNUQ0YnNpRUUwdVBPb3RQUFotVkt0VjdCaEUwSnAxZlVHdlk2ZGphV0x2N3FxS2lEVXlNaG1LTjdaR0ZyMkt5S3Y0WDUyWDJleVFlai13RFA5c3N3T29uQU9IWlFKdjVEODBYV3JNOWx2Mzlwc0lvRWJ0VUtRNC1hNzJrakRvNW96bUE?oc=5",
+          "source": "Simply Wall St",
+          "published": "2026-12-30T02:08:34+00:00"
         }
       ]
     },
@@ -541,65 +565,65 @@
       "sector": "Enterprise AI & Cloud",
       "prev_close": null,
       "prev_change_pct": null,
-      "stance": "Neutral-Negative",
-      "sentiment_score": -20,
+      "stance": "Bullish",
+      "sentiment_score": 100,
       "conviction": "High",
-      "expected_move_bias": "-0.3% to -1.5% bias",
-      "summary": "Key previous-day headlines: Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here - 24/7 Wall St. | Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT) - Yahoo Finance | Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? - Yahoo Finance UK",
-      "stock_impact_analysis": "Automated headline balance reads Neutral-Negative (score -20; 2 positive / 3 negative signals). Expect -0.3% to -1.5% bias at the open, subject to index futures and pre-market volume.",
+      "expected_move_bias": "+1.0% to +3.0% bias",
+      "summary": "Key previous-day headlines: Microsoft Stock Is Approaching a Potential Turning Point. Here\u2019s What Comes Next. - 24/7 Wall St. | Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance Singapore | MSFT vs. GOOGL: Which Stock Could Make You More Money in 2027? - The Globe and Mail",
+      "stock_impact_analysis": "Automated headline balance reads Bullish (score +100; 2 positive / 0 negative signals). Expect +1.0% to +3.0% bias at the open, subject to index futures and pre-market volume.",
       "catalysts": [
-        "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here - 24/7 Wall St.",
-        "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT) - Yahoo Finance"
+        "Microsoft Stock Is Approaching a Potential Turning Point. Here\u2019s What Comes Next. - 24/7 Wall St.",
+        "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance Singapore"
       ],
       "risks": [],
       "articles": [
         {
-          "title": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdGpUdV9hVjk5YlcwV2J3akhESkRzOXFBMmhxU2w5UktrRFgtTDgwSXZBX1BkbVBodWljaE5jSFJCa2pOV3RGSEJiMXFrNi1tN3pFaDkyWWlJNVlCX01aTF9SanI4aGhmN3FDQzlQUmwtQ09ObXNWN2s5b1lPMDU5anBtamF3ME0zcFRUeUZNMFEyZFFlSFZpWkRJeTJNdjBYendBbXhTYmRyNjJ5ZmRTbFh0d01LZTg?oc=5",
+          "title": "Microsoft Stock Is Approaching a Potential Turning Point. Here\u2019s What Comes Next. - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejJtQ2JPUWdueDRFVzR1ODlZSUZoV1hYNUNnNGxBQ20xWmRVTUNqQW9HLWUyMHpzd1I1a2s2aURIMzBYOEl6UDF0d0ljcHRzV1VOYlhQb3VObnh1cGlKVzVxdDdnN0JvTWVOWWhyeWtVbl9YWV80SjZXSXViWlFJdVU1SFdjcUx5S2RVSWQwSGs4N1lOb2x0UXVaYWhBN09jalh4NkNGTmJBMFZSdXk3TVhzdW9BVWcySEpoYUk1VQ?oc=5",
           "source": "24/7 Wall St.",
-          "published": "2026-12-29T12:15:00+00:00"
+          "published": "2026-12-29T17:03:00+00:00"
         },
         {
-          "title": "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFNSd0JPUnUtbEs3LTd3SlpQNVZ4MUNHNjdZdWNmNElEWXVndDlWNk1vSnNpYWkzMERkdm84bUM5bVlhWlNFcGx6bUtwWFpWMGNaMlU2Ynp5dVI4aF9DWEdvTU1JRmlhblJsTXNWT0o5NG9jNEdwaTQ3SWRHenZJT0JMT0hhSWJwU3huZWVnWlMtZlBXYjhHZmhESTZmS1VrWTZGQ0ZCOVY?oc=5",
+          "title": "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiNU1JZVotUjB3Um5rQmItVmlTbjFFa19vcWdDMlNPVUx4V1R2dGc1NXZiZmdFMEE0enNtYW4tclROdEJYUkZVT2J4MkVJa1VKQ3c?oc=5",
+          "source": "Yahoo Finance Singapore",
+          "published": "2026-12-29T17:03:06+00:00"
+        },
+        {
+          "title": "MSFT vs. GOOGL: Which Stock Could Make You More Money in 2027? - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONVJsMERMVUdlTWpBam5DY2VvdGhuZjd3QjVDWGNiZjAwYUpRNC1yaVR4cEIzV1lacXI4eDZmNlNUOUFvb01ndHRwbm9rRzVRbXg4Tmt0c2FoNjBrWE80RDctVVozTktHYVpuYVVEdEZDLXA4X2FiTUZUSWdEQ3RILTczRzBSOEhnOENLUUpPNFY3S3VPVE1DXzgxbmU4QURpbm0xV1Jsb05uaDlDd3RjeW82MVJkMkQyeVUtZmtHbHoyaUNOaDVVLVluRGhjT2tqQlczOGFvV1ZIeHRs?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-29T16:18:57+00:00"
+        },
+        {
+          "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-29T21:42:00+00:00"
+        },
+        {
+          "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSHVyRkZTY2tzSTQ0bDFEQlltT29TOXRkT3lnMVl0U2hsWXNXeEFhbzREV09XWkUxeXZ0RjFyRzA1TDZXV0pTM1loTV8yandJOVVxUEJVci14OUNFUGJJUVg2eVhVMjZsUTI4RlhTeEFtRkdtbDB2RGtXVmd3TVFud0MwMlRxMTlEdUV1dkZ1aC1JOXVUZDlmV0kzUklzeVJmVUF3R19Ualc1OVg1X0JxcG5oNFRUNW04OW5hSmhWWEg0QmMxXy1nV1J3Znk1Sm0xRVlHRGRjV2JfN09zYnFROWhZRTJoMHd1dEt4WXhNaw?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-29T18:47:00+00:00"
+        },
+        {
+          "title": "Microsoft Stock Is Approaching a Potential Turning Point. Here\u2019s What Comes Next. - AOL.ca",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYllGSVNEOTFoZGQyOGVyRzJHNF8xLUxRWWVCX0dTTFRtX2pfcjVCQng5V2RWRDRiN3d2dG44Zm0tOVEtX2RUOHY5WUVwdDY2R3o1dGVFNV9YUnBJbHItb1ItOGxuLWxvckViR1JUTEdtTG1lZFhRRGpnT0V6ZTRvcUh0eXY1aC1ia1M0WHlhVkNsZw?oc=5",
+          "source": "AOL.ca",
+          "published": "2026-12-29T17:03:12+00:00"
+        },
+        {
+          "title": "Why Does Nightview Capital Believe Microsoft\u2019s (MSFT) AI Distribution Advantage Is Difficult to Replicate? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVBfQmlRQ0JuX3dsblc1ZGg1T1JLdGt3cG9lZDVSSkMzNHJRR3pqY3JhQWVaTlpVMzJ1dnBOc3YzdHRqcTNMMXpfbm80VkR3azMxZlJFc19sMGdacHdGeFEwbDFWMXpQaURVdWwyakNOazJCN1dmZ2ZoRmZpTDVYSzBxeFNmV09JTmVydkwzQWFMMDFodVBDY0ZlbVJtRW8?oc=5",
           "source": "Yahoo Finance",
-          "published": "2026-12-28T19:27:54+00:00"
+          "published": "2026-12-29T16:37:14+00:00"
         },
         {
-          "title": "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU9pdG1IMmFaWllfeGFpUjhvbHlqYWpLWWFEWnR0TERJdHo0eVVyMW84SmxhRHNNaENzUXJxR0RjZkg3dkhhNVdVV3g4SW9ERk5iU3l5cldhTmQyN0pZa2VYeVE5WE9wWTFZVFc4YkEyVmVWcFdTTENjZU5QUDhmM1hpNDQ?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "2026-12-28T14:23:00+00:00"
-        },
-        {
-          "title": "MSFT: Nadella Says AI Must Prove Real Returns Beyond Hype - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGJiUkgwb0MtYU9oQ2ZPb0tWbTRIaGRPNzNwWS1DMkp6TVM0Sm9EM2tlWmlsNmx5d1JnLU5uNWNwWi1ReDcyck9fQ21UODUwR3BjcHd4bGxqekx3enpHV3hpbVhNTklwT3hVQWJUa1FBWEdILTVWYkFlZVJjNnNjeWxPS3A3TVlXR29XeVVodDBCdVpjZ01pb0t1MA?oc=5",
-          "source": "GuruFocus",
-          "published": "2026-12-28T17:05:48+00:00"
-        },
-        {
-          "title": "What Is Microsoft (MSFT) CEO Satya Nadella Really Warning About On AI? - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQelVsY0dSUGpmTFVDN2ZxbWVZa3BXbmZKMkU1X0pxYjcwSlp6Slhxck1TcmdfVHFyc01qNkswNXNWZ2RDRVRDLVJqNzRiaXBpYm01SHBRZkwyZkRpejdLZWl2dFptcUhNWkdLeEJFLVhnN2Z3TWVMMk5ZS1J2S1d2c3hzN0pvdlZqV3JFSmhhX3dqdmRjc1dtcDl0YzY4SnBrcTFJWTJsZ0k5ZlI2dGNhaDdGenRvRDBWNGRuTWsyanRTNHFYSWtv0gHMAUFVX3lxTFBQV2ppRE53c0g3eFFVV0ZvOEJ5a1YwZmt5ZFFTU1gxVlgwOHlFY0lCaWduTXhBRlVfcDdaMmhPbnlIYmo2bWgyMlFoNGpBaHdBU2ZVNXZZRHdYVk5ta2pyU3pROWE4ZlZaSTFRYjg4UURNRkdtN1h6SUdwWDJOYk1UZG05WjlOOHJVaE5lVUoxOUV4VUtrZHNSaUdMLTFTWGVmSW5yejZrX1U5U0YzZVM1VzhKYTZidGxiUjNvTTcwV2VYcktUQXZsb0tjMg?oc=5",
-          "source": "Simply Wall St",
-          "published": "2026-12-28T22:07:25+00:00"
-        },
-        {
-          "title": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who\u2019s Actually Paying for AI - AOL.com",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42WVNsUnQwcDJNNkplQ2k3MmduN1lvSzJPVk9iWktaeDNkdEtuVERzZHc4WW9CNEdYWV9DeWxOSEczMnF0aG9YQVhPeEJic0tsU1RHUDZTcjBvb2MyTlJRY2VBX2JwV3dGSjNVdkpBUnJfdw?oc=5",
-          "source": "AOL.com",
-          "published": "2026-12-28T13:35:56+00:00"
-        },
-        {
-          "title": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who\u2019s Actually Paying for AI - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVjlEM0xhdG5pbmtEOXBGTy1vdTBuYXY2a2Y1ZlZuckptQUNkZFN0WDhHOVQ3eXNDTjJINUlwVGpQLXdyTFFXeFVla0FWRkRrdkVkbFJvSVpWcWZMS016U1pLZTNmM2VqSFRqU2p0WWNOTWtzSnZFTk05VXMycFNwN0V1U3kyRUVVc2Qya0FBTm1ZSFdxWGRLSW1mTVRhU3AwZ2xDSU0zZXZETkxWSFVObElnWDNGUEpuZkdNd0htVy1WUVh6UUNLSGNiUlE3ekMtYUY0V09ieGcxR1M5STkxdi13SnBYTkdFOXlvX0JoTTFjcl9ReWZRUDV2VE5Rend3cEE?oc=5",
-          "source": "24/7 Wall St.",
-          "published": "2026-12-28T13:35:00+00:00"
-        },
-        {
-          "title": "Microsoft Stock Slips 0.62% After White House Memo Targets Contractor Offshoring - JournalArta",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmRiSTVCa1c2NXdrOXc2VVc0NXE3RU9vV09HOE5iMTRzeUlfNWJ5cmZXNngyaE13TWJtMDUySDlZeGtFSVVWT19KUmdPQ1RTMFpveDBfZ0tmdFFMN2d0SFVObExEZTl2WXYxQVMtV2ZpMkJhREtMOThkd3E2S3B3aWRfeERyMHo0d3g0cW5JMjR2bTR5M1lseFBPek00SGF4aE0wdWx6cjVRYS1rMC1lcU9RbGdBMEdqNWc?oc=5",
-          "source": "JournalArta",
-          "published": "2026-12-29T12:27:00+00:00"
+          "title": "Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN01qbEljaElKXzEzRV9UWk1pYnhsT1dGM2ZQamZQeWJiX1I3eERXZHUwV09oYlJUSmNTMFdVbUVjUDJka1BtWUxBUVlid0ZFWE5qM1dKNWFiS05IWWpfT0pCNUE3V1NObElMQnZCR19jMzkzYUZjc3VyNGlzMGRlS0hUQVRDZw?oc=5",
+          "source": "Seeking Alpha",
+          "published": "2026-12-30T08:10:30+00:00"
         }
       ]
     }
